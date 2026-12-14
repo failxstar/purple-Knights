@@ -1781,14 +1781,47 @@ body:not([data-active-page="home"]) .page-section {
   inset: 0;
 }
 
-.gallery-visual img {
+.gallery-visual > img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 0.55s ease;
 }
 
-.gallery-tile:hover .gallery-visual img {
+.gallery-video-poster {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 50% 28%, rgba(168, 85, 247, 0.45), transparent 56%),
+    radial-gradient(circle at 20% 80%, rgba(245, 197, 66, 0.2), transparent 48%),
+    linear-gradient(165deg, #271347 0%, #150c27 56%, #0b0712 100%);
+  overflow: hidden;
+}
+
+.gallery-video-poster::before {
+  content: "";
+  position: absolute;
+  inset: -25%;
+  background: conic-gradient(from 180deg at 50% 35%, transparent 0deg, rgba(245, 197, 66, 0.14) 24deg, transparent 54deg);
+  pointer-events: none;
+}
+
+.gallery-poster-crest {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  object-fit: cover;
+  opacity: 0.34;
+  border: 1.5px solid rgba(245, 197, 66, 0.5);
+  transform: translateY(-18px);
+}
+
+.gallery-tile:hover .gallery-visual > img {
   transform: scale(1.06);
 }
 
@@ -1942,6 +1975,14 @@ body:not([data-active-page="home"]) .page-section {
   width: 100%;
   max-height: 62vh;
   object-fit: contain;
+}
+
+.lightbox-embed {
+  width: min(390px, 100%);
+  height: min(640px, 66vh);
+  border: 0;
+  border-radius: 14px;
+  background: #0b0712;
 }
 
 .lightbox-body {

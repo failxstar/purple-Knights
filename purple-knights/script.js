@@ -37,8 +37,8 @@
     },
     {
       src: "assets/teddy-mascot.jpg",
-      tag: "03 • 12FT TEDDY & MASCOT SHOWS",
-      caption: "Showstopping Purple Mascots for Crowd Energy",
+      tag: "03 • ALL TEDDY & MASCOT VARIETIES",
+      caption: "All Types of Teddy & Mascots Arranged (12ft Giant Teddy & More)",
       alt: "Purple Knights giant purple teddy mascot performing live"
     },
     {
@@ -79,9 +79,10 @@
       number: "03",
       title: "Mascot & Teddy Shows",
       description:
-        "12-feet purple teddy mascot and costumed character entertainment bringing excitement to birthdays, weddings and street celebrations.",
+        "All types and varieties of Teddy Bears and Mascot characters can be arranged—including our signature 12ft Giant Purple Teddy and custom character costumes for birthdays, weddings and grand events.",
       imageSrc: "assets/teddy-mascot.jpg",
-      imageAlt: "Purple Knights giant purple mascot surrounded by celebration confetti"
+      imageAlt: "Purple Knights giant purple mascot surrounded by celebration confetti",
+      todoLabel: "All Teddy & Mascot Varieties Available"
     },
     {
       id: "car-surprise",
@@ -105,103 +106,320 @@
   ];
 
   const GALLERY_ITEMS = [
+    // --- Car Surprise Videos (5 Reels) ---
+    {
+      title: "Car Surprise Grand Reveal (Viral Reel)",
+      mediaType: "Video Reel",
+      filterCategories: ["Car Surprise"],
+      category: "Car Surprise",
+      imageSrc: "assets/reels/DehbHXAyhnP.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DehbHXAyhnP/",
+      embedUrl: "https://www.instagram.com/reel/DehbHXAyhnP/embed/",
+      description: "Pinned Purple Knights Car Surprise Reel featuring grand balloon & fairy-light trunk reveal.",
+      alt: "Car Surprise Grand Reveal Reel from Purple Knights Instagram"
+    },
+    {
+      title: "Anniversary Car Trunk Surprise",
+      mediaType: "Video Reel",
+      filterCategories: ["Car Surprise"],
+      category: "Car Surprise",
+      imageSrc: "assets/car-surprise.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DgidohvzBVb/",
+      embedUrl: "https://www.instagram.com/reel/DgidohvzBVb/embed/",
+      description: "Warm fairy-light car boot surprise with gold Happy Anniversary banner and purple-gold balloons.",
+      alt: "Decorated open car boot with Happy Anniversary banner and balloons"
+    },
+    {
+      title: "Premium Car Surprise in Trichy",
+      mediaType: "Video Reel",
+      filterCategories: ["Car Surprise"],
+      category: "Car Surprise",
+      imageSrc: "assets/reels/DfOG4FJy-6m.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DfOG4FJy-6m/",
+      embedUrl: "https://www.instagram.com/reel/DfOG4FJy-6m/embed/",
+      description: "Premium surprise car boot setup and birthday celebration reveal in Trichy.",
+      alt: "Premium Car Surprise Reel from Purple Knights Instagram"
+    },
+    {
+      title: "Birthday & Surprise Moment Reel",
+      mediaType: "Video Reel",
+      filterCategories: ["Car Surprise"],
+      category: "Car Surprise",
+      imageSrc: "assets/reels/DgmyIAkykRF.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DgmyIAkykRF/",
+      embedUrl: "https://www.instagram.com/reel/DgmyIAkykRF/embed/",
+      description: "Emotional surprise celebration moment captured live in Trichy.",
+      alt: "Birthday Surprise Moment Reel from Purple Knights Instagram"
+    },
+    {
+      title: "Birthday & Baby Gift Surprise",
+      mediaType: "Video Reel",
+      filterCategories: ["Car Surprise"],
+      category: "Car Surprise",
+      imageSrc: "assets/reels/DghLONsykxT.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DghLONsykxT/",
+      embedUrl: "https://www.instagram.com/reel/DghLONsykxT/embed/",
+      description: "Special birthday and baby gift surprise celebration moment.",
+      alt: "Birthday and Baby Gift Surprise Reel from Purple Knights Instagram"
+    },
+
+    // --- Chenda Melam Videos (8 Reels, including DJ & Chenda Fusion) ---
     {
       title: "Kerala Chenda Melam Grand Entry",
-      mediaType: "Reels",
-      filterCategory: "Chenda Melam",
+      mediaType: "Video Reel",
+      filterCategories: ["Chenda Melam"],
       category: "Chenda Melam",
       imageSrc: "assets/chenda-outdoor.jpg",
       mediaUrl: "https://www.instagram.com/_purple.knights_/reel/Dg7EZ_0RTEk/",
+      embedUrl: "https://www.instagram.com/reel/Dg7EZ_0RTEk/embed/",
       description: "Live outdoor Kerala Chenda Melam performance across Trichy celebrations.",
       alt: "Purple Knights Kerala Chenda Melam troupe performing outdoors"
     },
     {
       title: "Courtyard Percussion Troupe",
-      mediaType: "Reels",
-      filterCategory: "Chenda Melam",
+      mediaType: "Video Reel",
+      filterCategories: ["Chenda Melam"],
       category: "Chenda Melam",
       imageSrc: "assets/chenda-courtyard.jpg",
       mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DfxXqteSeoR/",
+      embedUrl: "https://www.instagram.com/reel/DfxXqteSeoR/embed/",
       description: "Five-member synchronized Chenda Melam formation for traditional welcomes.",
       alt: "Five Chenda drummers performing in courtyard formation"
     },
     {
-      title: "DJ Console & LED Light Rig",
-      mediaType: "Reels",
-      filterCategory: "DJ & Fusion",
-      category: "DJ & Fusion",
-      imageSrc: "assets/dj-console.jpg",
-      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DgASWTJyhAO/",
-      description: "Custom DJ console and dynamic lighting rig built for high-energy dance floors.",
-      alt: "DJ booth with boombox panel and overhead LED stage lights"
-    },
-    {
       title: "Indoor Hall DJ + Chenda Fusion",
-      mediaType: "Reels",
-      filterCategory: "DJ & Fusion",
-      category: "DJ & Fusion",
+      mediaType: "Video Reel",
+      filterCategories: ["Chenda Melam", "DJ & Fusion"],
+      category: "Chenda Melam • DJ Fusion",
       imageSrc: "assets/dj-chenda-hall.jpg",
       mediaUrl: "https://www.instagram.com/_purple.knights_/reel/Dg3zOLmR5kO/",
+      embedUrl: "https://www.instagram.com/reel/Dg3zOLmR5kO/embed/",
       description: "Traditional drummers teamed up with colorful DJ lighting inside a wedding hall.",
       alt: "Chenda performers inside an illuminated wedding reception hall"
     },
     {
+      title: "DJ Console & Chenda Fusion Set",
+      mediaType: "Video Reel",
+      filterCategories: ["Chenda Melam", "DJ & Fusion"],
+      category: "Chenda Melam • DJ Fusion",
+      imageSrc: "assets/dj-console.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DgASWTJyhAO/",
+      embedUrl: "https://www.instagram.com/reel/DgASWTJyhAO/embed/",
+      description: "Custom DJ booth paired with live Chenda Melam percussion.",
+      alt: "Purple Knights DJ console and fusion setup"
+    },
+    {
+      title: "Trichy Chenda Melam Showcase",
+      mediaType: "Video Reel",
+      filterCategories: ["Chenda Melam"],
+      category: "Chenda Melam",
+      imageSrc: "assets/reels/Dg7m3rERq2K.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/Dg7m3rERq2K/",
+      embedUrl: "https://www.instagram.com/reel/Dg7m3rERq2K/embed/",
+      description: "High-energy Trichy event Chenda Melam percussion performance.",
+      alt: "Trichy Chenda Melam Showcase Reel"
+    },
+    {
+      title: "Chenda Melam Trending Beats",
+      mediaType: "Video Reel",
+      filterCategories: ["Chenda Melam"],
+      category: "Chenda Melam",
+      imageSrc: "assets/reels/DgRxoMBRt2C.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DgRxoMBRt2C/",
+      embedUrl: "https://www.instagram.com/reel/DgRxoMBRt2C/embed/",
+      description: "Power-packed traditional Chenda Melam rhythm reel.",
+      alt: "Chenda Melam Trending Beats Reel"
+    },
+    {
+      title: "Chenda Melam Event Program",
+      mediaType: "Video Reel",
+      filterCategories: ["Chenda Melam"],
+      category: "Chenda Melam",
+      imageSrc: "assets/reels/DfHmbpgyJZu.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DfHmbpgyJZu/",
+      embedUrl: "https://www.instagram.com/reel/DfHmbpgyJZu/embed/",
+      description: "Live Chenda Melam celebration program highlight.",
+      alt: "Chenda Melam Event Program Reel"
+    },
+    {
+      title: "Kerala Chenda Melam Live Stage",
+      mediaType: "Video Reel",
+      filterCategories: ["Chenda Melam"],
+      category: "Chenda Melam",
+      imageSrc: "assets/reels/DdZo057xi_D.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DdZo057xi_D/",
+      embedUrl: "https://www.instagram.com/reel/DdZo057xi_D/embed/",
+      description: "Traditional Kerala Chenda Melam performance highlight.",
+      alt: "Kerala Chenda Melam Live Stage Reel"
+    },
+
+    // --- Teddy & Mascot Videos (5 Reels — All Varieties Available) ---
+    {
       title: "12ft Purple Mascot Night Show",
-      mediaType: "Reels",
-      filterCategory: "Mascot & Teddy",
+      mediaType: "Video Reel",
+      filterCategories: ["Mascot & Teddy"],
       category: "Mascot & Teddy",
       imageSrc: "assets/teddy-mascot.jpg",
       mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DgVQk5vyQ81/",
-      description: "Giant purple mascot entertaining crowds at night with confetti and music.",
+      embedUrl: "https://www.instagram.com/reel/DgVQk5vyQ81/embed/",
+      description: "Giant purple mascot entertaining crowds at night with confetti and music. All teddy & mascot types can be arranged.",
       alt: "Giant purple mascot dancing in celebration confetti"
     },
     {
-      title: "Anniversary Car Trunk Surprise",
-      mediaType: "Reels",
-      filterCategory: "Car Surprise",
-      category: "Car Surprise",
-      imageSrc: "assets/car-surprise.jpg",
-      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DgidohvzBVb/",
-      description: "Warm fairy-light car boot surprise with gold banner and purple-gold balloons.",
-      alt: "Decorated open car boot with Happy Anniversary banner and balloons"
+      title: "Vinayagar Chaturthi Teddy & Chenda",
+      mediaType: "Video Reel",
+      filterCategories: ["Mascot & Teddy"],
+      category: "Mascot & Teddy",
+      imageSrc: "assets/festival-crowd.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DdbfHQqSoi_/",
+      embedUrl: "https://www.instagram.com/reel/DdbfHQqSoi_/embed/",
+      description: "High-energy Vinayagar Chaturthi celebration featuring teddy mascot & percussion.",
+      alt: "Crowd celebrating under festival lights with Purple Knights"
     },
+    {
+      title: "Teddy & Mascot Varieties Pre-Book",
+      mediaType: "Video Reel",
+      filterCategories: ["Mascot & Teddy"],
+      category: "Mascot & Teddy",
+      imageSrc: "assets/reels/DeFTQAwSpH5.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DeFTQAwSpH5/",
+      embedUrl: "https://www.instagram.com/reel/DeFTQAwSpH5/embed/",
+      description: "All types of teddy & mascot shows available for pre-booking.",
+      alt: "Teddy & Mascot Varieties Reel"
+    },
+    {
+      title: "Teddy Character Crowd Dance",
+      mediaType: "Video Reel",
+      filterCategories: ["Mascot & Teddy"],
+      category: "Mascot & Teddy",
+      imageSrc: "assets/reels/DdxzOuRRzRb.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DdxzOuRRzRb/",
+      embedUrl: "https://www.instagram.com/reel/DdxzOuRRzRb/embed/",
+      description: "Live teddy character dance and family entertainment highlight.",
+      alt: "Teddy Character Crowd Dance Reel"
+    },
+    {
+      title: "Mascot Surprise Entry Highlight",
+      mediaType: "Video Reel",
+      filterCategories: ["Mascot & Teddy"],
+      category: "Mascot & Teddy",
+      imageSrc: "assets/reels/DdHAsZtSHpA.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DdHAsZtSHpA/",
+      embedUrl: "https://www.instagram.com/reel/DdHAsZtSHpA/embed/",
+      description: "Teddy & mascot show performance reel.",
+      alt: "Mascot Surprise Entry Reel"
+    },
+
+    // --- Additional Event & Collab Reels from @_purple.knights_ (7 Reels — completing all 25 Reels) ---
+    {
+      title: "Birthday Surprise & Special Moments",
+      mediaType: "Video Reel",
+      filterCategories: ["Car Surprise", "Events & Posters"],
+      category: "Surprise • Collab Reel",
+      imageSrc: "assets/reels/DfPjQhMivtm.jpg",
+      mediaUrl: "https://www.instagram.com/eleyyymakka_vlogz/reel/DfPjQhMivtm/",
+      embedUrl: "https://www.instagram.com/reel/DfPjQhMivtm/embed/",
+      description: "Tamil collab reel featuring Purple Knights birthday surprises and special celebration moments in Trichy.",
+      alt: "Birthday Surprise and Special Moments Collab Reel"
+    },
+    {
+      title: "Trichy Jamal Mohamed College Crowd Reel",
+      mediaType: "Video Reel",
+      filterCategories: ["Events & Posters"],
+      category: "Trichy Events • Collab",
+      imageSrc: "assets/reels/DfKDQ31TFHw.jpg",
+      mediaUrl: "https://www.instagram.com/sarveshh_.x._/reel/DfKDQ31TFHw/",
+      embedUrl: "https://www.instagram.com/reel/DfKDQ31TFHw/embed/",
+      description: "High-energy Trichy college celebration collab reel with @_purple.knights_.",
+      alt: "Trichy Jamal Mohamed College Event Collab Reel"
+    },
+    {
+      title: "Purple Knights Viral Event Collab",
+      mediaType: "Video Reel",
+      filterCategories: ["Events & Posters"],
+      category: "Events • Collab Reel",
+      imageSrc: "assets/reels/Df2PcxASJX5.jpg",
+      mediaUrl: "https://www.instagram.com/_trending_mani__/reel/Df2PcxASJX5/",
+      embedUrl: "https://www.instagram.com/reel/Df2PcxASJX5/embed/",
+      description: "Trending event highlight reel shared in collaboration with @_purple.knights_.",
+      alt: "Purple Knights Viral Event Collab Reel"
+    },
+    {
+      title: "Purple Knights Celebration Collab",
+      mediaType: "Video Reel",
+      filterCategories: ["Events & Posters"],
+      category: "Events • Collab Reel",
+      imageSrc: "assets/reels/DfjQ-GhRfYR.jpg",
+      mediaUrl: "https://www.instagram.com/__look_._at_._me____/reel/DfjQ-GhRfYR/",
+      embedUrl: "https://www.instagram.com/reel/DfjQ-GhRfYR/embed/",
+      description: "Live event highlight reel featuring Purple Knights booking line 7604857574.",
+      alt: "Purple Knights Celebration Collab Reel"
+    },
+    {
+      title: "Purple Knights of Kalasamithi",
+      mediaType: "Video Reel",
+      filterCategories: ["Events & Posters"],
+      category: "Event Highlights",
+      imageSrc: "assets/reels/De6yxP5SNwJ.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/De6yxP5SNwJ/",
+      embedUrl: "https://www.instagram.com/reel/De6yxP5SNwJ/embed/",
+      description: "Purple Knights Kalasamithi program highlight reel.",
+      alt: "Purple Knights of Kalasamithi Reel"
+    },
+    {
+      title: "Purple Knights x @ft__divazx Showcase",
+      mediaType: "Video Reel",
+      filterCategories: ["Events & Posters"],
+      category: "Brand • Collab Reel",
+      imageSrc: "assets/reels/DeYygUmvvsc.jpg",
+      mediaUrl: "https://www.instagram.com/ft__divazx/reel/DeYygUmvvsc/",
+      embedUrl: "https://www.instagram.com/reel/DeYygUmvvsc/embed/",
+      description: "Official collab reel with Purple Knights admin @ft__divazx.",
+      alt: "Purple Knights and Admin Collab Reel"
+    },
+    {
+      title: "Trichy Crowd Hype Showcase",
+      mediaType: "Video Reel",
+      filterCategories: ["Events & Posters"],
+      category: "Event Highlights",
+      imageSrc: "assets/reels/DeTYInUxJEe.jpg",
+      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DeTYInUxJEe/",
+      embedUrl: "https://www.instagram.com/reel/DeTYInUxJEe/embed/",
+      description: "High-energy Purple Knights area crowd celebration highlight.",
+      alt: "Trichy Crowd Hype Showcase Reel"
+    },
+
+    // --- Catering & Official Posters ---
     {
       title: "Traditional Banana-Leaf Catering Feast",
       mediaType: "Photo",
-      filterCategory: "Catering",
+      filterCategories: ["Catering"],
       category: "Catering",
       imageSrc: "assets/catering-feast.jpg",
       mediaUrl: INSTAGRAM_PROFILE_URL,
+      embedUrl: null,
       description: "Complete South Indian wedding & event banana-leaf spread with biryani, starters, parotta, curries and sweets.",
       alt: "Traditional South Indian banana-leaf catering feast"
     },
     {
-      title: "Festival Street Celebration",
-      mediaType: "Reels",
-      filterCategory: "Events & Posters",
-      category: "Events & Posters",
-      imageSrc: "assets/festival-crowd.jpg",
-      mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DdbfHQqSoi_/",
-      description: "High-energy Vinayagar Chaturthi street celebration with music and crowd dance.",
-      alt: "Crowd celebrating under festival lights with Purple Knights"
-    },
-    {
       title: "Chenda + 12ft Teddy Combo Offer",
-      mediaType: "Post",
-      filterCategory: "Events & Posters",
+      mediaType: "Poster",
+      filterCategories: ["Events & Posters"],
       category: "Events & Posters",
       imageSrc: "assets/poster-combo.jpg",
       mediaUrl: "https://www.instagram.com/_purple.knights_/p/DgcjDcMxXwB/",
+      embedUrl: null,
       description: "Featured Purple Knights combo poster pairing 6-member Chenda Melam and 12ft Teddy Show.",
       alt: "Purple Knights special offer poster for Chenda Melam and 12ft Teddy Show"
     },
     {
       title: "2026-27 Bookings Open Poster",
-      mediaType: "Post",
-      filterCategory: "Events & Posters",
+      mediaType: "Poster",
+      filterCategories: ["Events & Posters"],
       category: "Events & Posters",
       imageSrc: "assets/poster-2026-27.jpg",
       mediaUrl: "https://www.instagram.com/_purple.knights_/p/De5Vb29y2Vy/",
+      embedUrl: null,
       description: "Official Purple Knights crest poster for 2026-27 event bookings across Tamil Nadu.",
       alt: "Purple Knights 2026-27 bookings open poster with knight helmet emblem"
     }
@@ -713,7 +931,10 @@
 
       const title = document.createElement("span");
       title.className = "service-option-title";
-      title.textContent = service.title;
+      title.textContent =
+        service.id === "mascot-shows"
+          ? `${service.title} (All Varieties)`
+          : service.title;
 
       body.append(code, title);
       label.append(checkbox, body);
@@ -809,21 +1030,34 @@
     const filtered =
       activeFilter === "all"
         ? GALLERY_ITEMS
-        : GALLERY_ITEMS.filter((item) => item.filterCategory === activeFilter);
+        : GALLERY_ITEMS.filter((item) => item.filterCategories.includes(activeFilter));
 
     filtered.forEach((item) => {
       const tile = document.createElement("button");
       tile.type = "button";
       tile.className = "gallery-tile";
-      tile.setAttribute("aria-label", `Preview ${item.title} (${item.category})`);
+      tile.setAttribute("aria-label", `Play or preview ${item.title} (${item.category})`);
 
       const visual = document.createElement("div");
       visual.className = "gallery-visual";
 
-      const img = document.createElement("img");
-      img.src = item.imageSrc;
-      img.alt = item.alt;
-      visual.appendChild(img);
+      if (item.imageSrc) {
+        const img = document.createElement("img");
+        img.src = item.imageSrc;
+        img.alt = item.alt;
+        visual.appendChild(img);
+      } else {
+        const poster = document.createElement("div");
+        poster.className = "gallery-video-poster";
+        poster.setAttribute("role", "img");
+        poster.setAttribute("aria-label", item.alt);
+        const crest = document.createElement("img");
+        crest.src = "assets/logo.jpg";
+        crest.alt = "";
+        crest.className = "gallery-poster-crest";
+        poster.appendChild(crest);
+        visual.appendChild(poster);
+      }
 
       const overlay = document.createElement("div");
       overlay.className = "gallery-overlay";
@@ -856,7 +1090,7 @@
 
       const cta = document.createElement("span");
       cta.className = "gallery-cta-text";
-      cta.textContent = "Preview & Watch on Instagram →";
+      cta.textContent = item.embedUrl ? "▶ Play Video Reel" : "Preview Photo →";
 
       bottomBar.append(cat, title, cta);
       tile.append(visual, overlay, topBar, playIndicator, bottomBar);
@@ -872,8 +1106,16 @@
 
     const buttons = filterBar.querySelectorAll("[data-filter]");
     buttons.forEach((btn) => {
+      const filterKey = btn.getAttribute("data-filter") || "all";
+      const matchCount =
+        filterKey === "all"
+          ? GALLERY_ITEMS.length
+          : GALLERY_ITEMS.filter((i) => i.filterCategories.includes(filterKey)).length;
+      const baseLabel = btn.textContent.replace(/\s*\(\d+\)$/, "");
+      btn.textContent = `${baseLabel} (${matchCount})`;
+
       btn.addEventListener("click", () => {
-        activeFilter = btn.getAttribute("data-filter") || "all";
+        activeFilter = filterKey;
         buttons.forEach((b) => {
           const active = b === btn;
           b.classList.toggle("is-active", active);
@@ -889,17 +1131,34 @@
   function openLightbox(item) {
     const modal = document.getElementById("lightbox-modal");
     const img = document.getElementById("lightbox-img");
+    const embed = document.getElementById("lightbox-embed");
     const category = document.getElementById("lightbox-category");
     const title = document.getElementById("lightbox-title");
     const desc = document.getElementById("lightbox-desc");
     const igLink = document.getElementById("lightbox-ig-link");
     const closeBtn = document.getElementById("lightbox-close-btn");
 
-    if (!modal || !img || !title) return;
+    if (!modal || !title) return;
 
     lastFocusedBeforeLightbox = document.activeElement;
-    img.src = item.imageSrc;
-    img.alt = item.alt;
+
+    if (item.embedUrl && embed) {
+      if (img) {
+        img.hidden = true;
+        img.src = "";
+      }
+      embed.hidden = false;
+      embed.src = item.embedUrl;
+    } else if (img) {
+      if (embed) {
+        embed.hidden = true;
+        embed.src = "";
+      }
+      img.hidden = false;
+      img.src = item.imageSrc || "assets/logo.jpg";
+      img.alt = item.alt;
+    }
+
     if (category) category.textContent = `${item.category} • ${item.mediaType}`;
     title.textContent = item.title;
     if (desc) desc.textContent = item.description;
@@ -912,7 +1171,12 @@
 
   function closeLightbox() {
     const modal = document.getElementById("lightbox-modal");
+    const embed = document.getElementById("lightbox-embed");
     if (!modal || modal.hidden) return;
+    if (embed) {
+      embed.src = "";
+      embed.hidden = true;
+    }
     modal.hidden = true;
     document.body.style.overflow = "";
     if (lastFocusedBeforeLightbox && typeof lastFocusedBeforeLightbox.focus === "function") {
