@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Purple Knights | Event Entertainment in Trichy &amp; Perambalur</title>
+  <meta name="description" content="Explore Kerala Chenda Melam, DJ and fusion performances, mascot and 12ft teddy shows, car surprise packages and catering across Trichy and Perambalur.">
+  <meta name="theme-color" content="#0b0712">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Purple Knights">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="Purple Knights | Event Entertainment in Trichy &amp; Perambalur">
+  <meta property="og:description" content="Tradition. Energy. Celebration. Kerala Chenda Melam, DJ &amp; Fusion, Mascot Shows, Car Surprise Packages and Catering across Trichy &amp; Perambalur.">
+
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top" data-active-page="home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient High-Graphics Particle & Spotlight Canvas -->
+  <canvas class="stage-fx-canvas" id="stage-fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="#home" data-route="home" aria-label="Purple Knights Home">
+        <span class="brand-logo-ring">
+          <img
+            src="assets/logo.jpg"
+            alt="Purple Knights official logo"
+            width="44"
+            height="44"
+            class="brand-logo-img"
+          >
+        </span>
+        <span class="brand-text">
+          <span class="brand-wordmark">PURPLE KNIGHTS</span>
+          <span class="brand-sub">Tradition &bull; Energy &bull; Celebration</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="#home" data-route="home">Home</a></li>
+          <li><a class="nav-link" href="#services" data-route="services">Services</a></li>
+          <li><a class="nav-link" href="#how-it-works" data-route="how-it-works">Process</a></li>
+          <li><a class="nav-link" href="#build-package" data-route="build-package">Build Package</a></li>
+          <li><a class="nav-link" href="#gallery" data-route="gallery">Gallery</a></li>
+          <li><a class="nav-link" href="#contact" data-route="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-gold btn-sm header-cta" href="#build-package" data-route="build-package">Enquire Now</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-toggle-bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-nav-drawer" hidden>
+      <div class="mobile-drawer-backdrop" data-drawer-close></div>
+      <nav class="mobile-drawer-panel" aria-label="Mobile navigation">
+        <div class="mobile-drawer-head">
+          <span class="drawer-brand-mini">
+            <img src="assets/logo.jpg" alt="" width="34" height="34" class="brand-logo-img">
+            <span class="brand-wordmark">PURPLE KNIGHTS</span>
+          </span>
+          <button
+            type="button"
+            class="drawer-close-btn"
+            id="drawer-close-btn"
+            aria-label="Close navigation menu"
+          >
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+              <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+        <ul class="mobile-nav-list">
+          <li><a class="mobile-nav-link is-active" href="#home" data-route="home">Home (All Overview)</a></li>
+          <li><a class="mobile-nav-link" href="#services" data-route="services">Services</a></li>
+          <li><a class="mobile-nav-link" href="#how-it-works" data-route="how-it-works">How It Works</a></li>
+          <li><a class="mobile-nav-link" href="#build-package" data-route="build-package">Build Your Package</a></li>
+          <li><a class="mobile-nav-link" href="#gallery" data-route="gallery">Gallery</a></li>
+          <li><a class="mobile-nav-link" href="#contact" data-route="contact">Contact</a></li>
+        </ul>
+        <div class="mobile-drawer-footer">
+          <a class="btn btn-gold btn-full mobile-nav-link" href="#build-package" data-route="build-package">Enquire Now</a>
+          <p class="mobile-drawer-region">Tiruchirappalli (Trichy) &amp; Perambalur &bull; +91 76048 57574</p>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Dedicated Single-Page Top Bar (Visible ONLY when viewing an individual page, hidden on Home) -->
+    <div class="page-subbar" id="page-subbar" hidden>
+      <div class="container page-subbar-inner">
+        <a class="back-home-link" href="#home" data-route="home">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true">
+            <path d="M12.5 4.5L7 10L12.5 15.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Back to Full Home</span>
+        </a>
+        <div class="page-subbar-status">
+          <span class="page-subbar-kicker">Dedicated Page View</span>
+          <strong class="page-subbar-title" id="page-subbar-title">Services</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         HERO SECTION (Visible on Home; hidden on individual pages)
+         ========================================================= -->
+    <section class="hero page-section" data-page-section="home-only" aria-labelledby="hero-heading">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-aurora"></div>
+        <div class="hero-beam hero-beam-left"></div>
+        <div class="hero-beam hero-beam-right"></div>
+        <div class="hero-grid-floor"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge-row hero-reveal" style="--reveal-delay: 0ms;">
+            <span class="live-pulse-dot" aria-hidden="true"></span>
+            <p class="eyebrow">EVENT ENTERTAINMENT &amp; CELEBRATIONS</p>
+          </div>
+
+          <h1 class="hero-title hero-reveal" id="hero-heading" style="--reveal-delay: 80ms;">
+            MAKE EVERY <span class="title-highlight">CELEBRATION</span> UNFORGETTABLE.
+          </h1>
+
+          <p class="hero-tagline hero-reveal" style="--reveal-delay: 150ms;">
+            Tradition. Energy. Celebration.
+          </p>
+
+          <p class="hero-description hero-reveal" style="--reveal-delay: 210ms;">
+            Kerala Chenda Melam, DJ and fusion sets, 12ft mascot &amp; teddy shows, car surprise packages and catering for weddings, birthdays and grand events across Trichy and Perambalur.
+          </p>
+
+          <div class="hero-actions hero-reveal" style="--reveal-delay: 280ms;">
+            <a class="btn btn-gold btn-lg" href="#build-package" data-scroll-or-route="build-package">BUILD YOUR PACKAGE</a>
+            <a class="btn btn-secondary btn-lg" href="#services" data-scroll-or-route="services">EXPLORE OUR SERVICES</a>
+          </div>
+
+          <div class="hero-quick-pages hero-reveal" style="--reveal-delay: 350ms;" aria-label="Jump to dedicated pages">
+            <span class="quick-pages-label">Open Page:</span>
+            <a class="quick-page-chip" href="#services" data-route="services">Services</a>
+            <a class="quick-page-chip" href="#build-package" data-route="build-package">Package Builder</a>
+            <a class="quick-page-chip" href="#gallery" data-route="gallery">Gallery</a>
+            <a class="quick-page-chip" href="#contact" data-route="contact">Contact</a>
+          </div>
+        </div>
+
+        <!-- High-Graphics 3D Interactive Stage Showcase with Real Brand Assets -->
+        <div class="hero-stage-wrap hero-reveal" style="--reveal-delay: 160ms;">
+          <div class="stage-deck" id="hero-stage">
+            <!-- Rotating Neon Crest Emblem -->
+            <div class="stage-orbital-ring stage-orbital-outer" aria-hidden="true"></div>
+            <div class="stage-orbital-ring stage-orbital-inner" aria-hidden="true"></div>
+
+            <!-- Interactive Live Photo Card Stack -->
+            <div class="stage-photo-frame">
+              <img
+                src="assets/chenda-outdoor.jpg"
+                alt="Purple Knights Kerala Chenda Melam live performance"
+                class="stage-active-photo"
+                id="stage-active-photo"
+              >
+              <div class="stage-photo-vignette" aria-hidden="true"></div>
+
+              <div class="stage-photo-hud-top">
+                <span class="stage-hud-pill">
+                  <span class="hud-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                  <span id="stage-slide-tag">01 &bull; KERALA CHENDA MELAM</span>
+                </span>
+              </div>
+
+              <div class="stage-photo-hud-bottom">
+                <p class="stage-slide-caption" id="stage-slide-caption">Traditional Percussion &amp; Grand Wedding Entries</p>
+                <div class="stage-slide-dots" id="stage-slide-dots" role="tablist" aria-label="Hero showcase highlights"></div>
+              </div>
+            </div>
+
+            <!-- Floating 3D Brand Badge & Poster Card -->
+            <div class="stage-floating-crest" aria-hidden="true">
+              <img src="assets/logo.jpg" alt="" class="floating-crest-img">
+            </div>
+
+            <div class="stage-floating-ticket">
+              <img src="assets/poster-2026-27.jpg" alt="Purple Knights 2026-27 Bookings Open" class="floating-ticket-thumb">
+              <div class="floating-ticket-meta">
+                <span class="floating-ticket-kicker">2026&ndash;27 Bookings</span>
+                <span class="floating-ticket-title">Trichy &amp; Perambalur</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kinetic Marquee Strip -->
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>KERALA CHENDA MELAM</span>
+          <span class="marquee-star">&#10022;</span>
+          <span>DJ &amp; FUSION SETS</span>
+          <span class="marquee-star">&#10022;</span>
+          <span>12FT TEDDY &amp; MASCOT SHOWS</span>
+          <span class="marquee-star">&#10022;</span>
+          <span>CAR SURPRISE PACKAGES</span>
+          <span class="marquee-star">&#10022;</span>
+          <span>EVENT CATERING</span>
+          <span class="marquee-star">&#10022;</span>
+          <span>TRICHY &amp; PERAMBALUR</span>
+          <span class="marquee-star">&#10022;</span>
+          <span>KERALA CHENDA MELAM</span>
+          <span class="marquee-star">&#10022;</span>
+          <span>DJ &amp; FUSION SETS</span>
+          <span class="marquee-star">&#10022;</span>
+          <span>12FT TEDDY &amp; MASCOT SHOWS</span>
+          <span class="marquee-star">&#10022;</span>
+          <span>CAR SURPRISE PACKAGES</span>
+          <span class="marquee-star">&#10022;</span>
+          <span>EVENT CATERING</span>
+          <span class="marquee-star">&#10022;</span>
+          <span>TRICHY &amp; PERAMBALUR</span>
+          <span class="marquee-star">&#10022;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SERVICES PAGE / SECTION
+         ========================================================= -->
+    <section class="section services-section page-section" id="services" data-page-section="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header-split" data-reveal>
+          <div class="section-header">
+            <p class="eyebrow">Signature Experiences</p>
+            <h2 class="section-title" id="services-heading">THE ART OF MAKING MOMENTS.</h2>
+            <p class="section-lead">
+              From traditional Kerala Chenda Melam to neon DJ fusion, giant mascots, surprise car entries and catering—bring every celebration moment together.
+            </p>
+          </div>
+          <a class="section-page-btn home-only-action" href="#services" data-route="services">
+            Open Services Page &rarr;
+          </a>
+        </div>
+
+        <div class="services-grid" id="services-grid">
+          <noscript>
+            <p class="noscript-note">Enable JavaScript to browse interactive service cards with original Purple Knights event photos.</p>
+          </noscript>
+        </div>
+
+        <!-- Floating Selection Bar when services are selected -->
+        <div class="selection-toast" id="selection-toast" hidden aria-live="polite">
+          <div class="selection-toast-text">
+            <strong id="toast-count-text">1 service selected</strong>
+            <span>Ready to customize your event enquiry.</span>
+          </div>
+          <a class="btn btn-gold btn-sm" href="#build-package" data-route="build-package">
+            Go to Package Builder &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HOW IT WORKS PAGE / SECTION
+         ========================================================= -->
+    <section class="section process-section page-section" id="how-it-works" data-page-section="how-it-works" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header-split" data-reveal>
+          <div class="section-header">
+            <p class="eyebrow">Enquiry Journey</p>
+            <h2 class="section-title" id="process-heading">FROM YOUR IDEA TO THE BIG MOMENT.</h2>
+            <p class="section-lead">
+              A clear, three-stage process to plan your custom celebration lineup directly with our team—without automated booking commitments.
+            </p>
+          </div>
+          <a class="section-page-btn home-only-action" href="#how-it-works" data-route="how-it-works">
+            Open Process Page &rarr;
+          </a>
+        </div>
+
+        <ol class="timeline-grid" data-reveal>
+          <li class="timeline-step">
+            <div class="timeline-marker">
+              <span class="timeline-num">01</span>
+              <span class="timeline-connector" aria-hidden="true"></span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Tell Us Your Plan</h3>
+              <p class="timeline-desc">Share your event date, location in Trichy, Perambalur or nearby areas, and celebration theme.</p>
+            </div>
+          </li>
+
+          <li class="timeline-step">
+            <div class="timeline-marker">
+              <span class="timeline-num">02</span>
+              <span class="timeline-connector" aria-hidden="true"></span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Choose Your Experience</h3>
+              <p class="timeline-desc">Pick individual performances or combine Chenda Melam, DJ &amp; Fusion, Teddy Shows, Car Surprises and Catering.</p>
+            </div>
+          </li>
+
+          <li class="timeline-step">
+            <div class="timeline-marker">
+              <span class="timeline-num">03</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Let's Make It Happen</h3>
+              <p class="timeline-desc">Send your prepared enquiry on WhatsApp to confirm schedules, custom combo pricing, and availability.</p>
+            </div>
+          </li>
+        </ol>
+
+        <!-- Featured Combo Spotlight Banner using Real Poster Graphic -->
+        <div class="combo-showcase-banner" data-reveal>
+          <div class="combo-poster-frame">
+            <img src="assets/poster-combo.jpg" alt="Purple Knights Chenda Melam and 12 Feet Teddy Show combo poster">
+          </div>
+          <div class="combo-showcase-copy">
+            <span class="eyebrow">Popular Celebration Combo</span>
+            <h3 class="combo-showcase-title">Mix Traditional Percussion with High-Energy Showstoppers.</h3>
+            <p class="combo-showcase-desc">
+              Combine our 6-member Kerala Chenda Melam troupe, 12ft Purple Teddy Mascot, DJ lighting rig, or Car Surprise setups into one coordinated event package.
+            </p>
+            <div class="combo-showcase-actions">
+              <a class="btn btn-gold" href="#build-package" data-route="build-package">Customize This Combination</a>
+              <a class="btn btn-secondary" href="#gallery" data-route="gallery">See Live Event Moments</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BUILD YOUR OWN PACKAGE PAGE / SECTION
+         ========================================================= -->
+    <section class="section package-section page-section" id="build-package" data-page-section="build-package" aria-labelledby="package-heading">
+      <div class="container">
+        <div class="section-header-split" data-reveal>
+          <div class="section-header">
+            <p class="eyebrow">Custom Event Enquiry</p>
+            <h2 class="section-title" id="package-heading">YOUR EVENT. YOUR COMBINATION.</h2>
+            <p class="section-lead">
+              Choose the experiences you need. Tell us about your event, and our team can discuss the right arrangements.
+            </p>
+          </div>
+          <a class="section-page-btn home-only-action" href="#build-package" data-route="build-package">
+            Open Package Builder Page &rarr;
+          </a>
+        </div>
+
+        <div class="package-workspace" data-reveal>
+          <form class="package-form" id="package-form" novalidate>
+            <div class="form-error-banner" id="form-error-banner" role="alert" aria-live="polite" hidden></div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label class="field-label" for="customer-name">
+                  Customer Name <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  class="field-input"
+                  type="text"
+                  id="customer-name"
+                  name="customerName"
+                  autocomplete="name"
+                  placeholder="Enter your full name"
+                  required
+                  aria-describedby="customer-name-error"
+                >
+                <p class="field-error" id="customer-name-error" role="status" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label class="field-label" for="customer-phone">
+                  Phone / WhatsApp Number <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  class="field-input"
+                  type="tel"
+                  id="customer-phone"
+                  name="customerPhone"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  placeholder="e.g. +91 98765 43210"
+                  required
+                  aria-describedby="customer-phone-error"
+                >
+                <p class="field-error" id="customer-phone-error" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label class="field-label" for="event-date">Event Date</label>
+                <input
+                  class="field-input"
+                  type="date"
+                  id="event-date"
+                  name="eventDate"
+                >
+              </div>
+
+              <div class="form-field">
+                <label class="field-label" for="event-location">Event Location</label>
+                <input
+                  class="field-input"
+                  type="text"
+                  id="event-location"
+                  name="eventLocation"
+                  placeholder="Trichy, Perambalur, or venue name"
+                >
+              </div>
+            </div>
+
+            <fieldset class="service-fieldset">
+              <legend class="field-label">Select Experiences (Choose one or more)</legend>
+              <div class="service-checkbox-grid" id="service-checkbox-grid"></div>
+            </fieldset>
+
+            <div class="form-field">
+              <label class="field-label" for="event-message">Additional Message</label>
+              <textarea
+                class="field-input field-textarea"
+                id="event-message"
+                name="eventMessage"
+                rows="4"
+                placeholder="Share occasion type (wedding, birthday, reception, college event), timings, or special requests..."
+              ></textarea>
+            </div>
+
+            <div class="form-submit-area">
+              <button type="submit" class="btn btn-gold btn-lg btn-full" id="submit-enquiry-btn">
+                PREPARE WHATSAPP ENQUIRY
+              </button>
+
+              <p class="form-disclaimer">
+                Submitting opens WhatsApp (+91 76048 57574) with your prepared enquiry message—press <strong>Send</strong> in WhatsApp to deliver it. This does not automatically confirm a booking.
+              </p>
+
+              <div class="whatsapp-result" id="whatsapp-result" aria-live="polite" hidden>
+                <p class="whatsapp-result-title">Your WhatsApp enquiry message is ready.</p>
+                <p class="whatsapp-result-desc">
+                  WhatsApp should open in a new tab with your selections pre-filled. Press <strong>Send</strong> inside WhatsApp, or use the direct fallback link below.
+                </p>
+                <div class="whatsapp-result-actions">
+                  <a
+                    class="btn btn-primary"
+                    id="whatsapp-fallback-link"
+                    href="https://wa.me/917604857574"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Open WhatsApp Enquiry
+                  </a>
+                </div>
+              </div>
+            </div>
+          </form>
+
+          <!-- Live Selected-Services Summary -->
+          <aside class="package-summary" aria-label="Selected services summary">
+            <div class="summary-brand-banner">
+              <img src="assets/logo.jpg" alt="" class="summary-mini-logo">
+              <div>
+                <span class="summary-eyebrow">Live Package Summary</span>
+                <p class="summary-sub-brand">Purple Knights Events</p>
+              </div>
+              <span class="summary-count" id="selected-count-badge" aria-live="polite">0 services selected</span>
+            </div>
+
+            <div class="summary-list-wrap">
+              <p class="summary-empty" id="summary-empty-state">
+                No services chosen yet. Pick services from the checklist or select any card on the Services page.
+              </p>
+              <ul class="summary-selected-list" id="summary-selected-list" hidden></ul>
+            </div>
+
+            <div class="summary-details-box">
+              <h3 class="summary-subheading">Event Snapshot</h3>
+              <dl class="summary-meta">
+                <div>
+                  <dt>Location</dt>
+                  <dd id="summary-location">Trichy / Perambalur (Not specified)</dd>
+                </div>
+                <div>
+                  <dt>Event Date</dt>
+                  <dd id="summary-date">Not selected yet</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="summary-note">
+              <span class="info-pill-gold">Catering Menu &amp; Pricing Confirmed on Enquiry</span>
+              <p>Direct booking discussions happen on WhatsApp (+91 76048 57574) with the Purple Knights team.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EVENT GALLERY PAGE / SECTION
+         ========================================================= -->
+    <section class="section gallery-section page-section" id="gallery" data-page-section="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header-split" data-reveal>
+          <div class="section-header">
+            <p class="eyebrow">Real Moments &amp; Reels</p>
+            <h2 class="section-title" id="gallery-heading">MOMENTS THAT SPEAK FOR THEMSELVES.</h2>
+            <p class="section-lead">
+              Authentic captures from Purple Knights performances across Trichy and Tamil Nadu. Tap any moment to inspect full-screen or watch the original Instagram Reel.
+            </p>
+          </div>
+          <a class="section-page-btn home-only-action" href="#gallery" data-route="gallery">
+            Open Gallery Page &rarr;
+          </a>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="gallery-filters" id="gallery-filters" role="tablist" aria-label="Filter event moments by category" data-reveal>
+          <button type="button" class="filter-chip is-active" data-filter="all" role="tab" aria-selected="true">All Highlights</button>
+          <button type="button" class="filter-chip" data-filter="Chenda Melam" role="tab" aria-selected="false">Chenda Melam</button>
+          <button type="button" class="filter-chip" data-filter="DJ & Fusion" role="tab" aria-selected="false">DJ &amp; Fusion</button>
+          <button type="button" class="filter-chip" data-filter="Mascot & Teddy" role="tab" aria-selected="false">Mascot &amp; Teddy</button>
+          <button type="button" class="filter-chip" data-filter="Car Surprise" role="tab" aria-selected="false">Car Surprise</button>
+          <button type="button" class="filter-chip" data-filter="Events & Posters" role="tab" aria-selected="false">Events &amp; Posters</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid" data-reveal></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT PAGE / SECTION
+         ========================================================= -->
+    <section class="section contact-section page-section" id="contact" data-page-section="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header-split" data-reveal>
+          <div class="section-header">
+            <p class="eyebrow">Direct Connection</p>
+            <h2 class="section-title" id="contact-heading">READY TO CREATE SOMETHING UNFORGETTABLE?</h2>
+            <p class="section-lead">
+              Tell us what you're celebrating. Connect directly via WhatsApp, phone, or Instagram to plan your event lineup.
+            </p>
+          </div>
+          <a class="section-page-btn home-only-action" href="#contact" data-route="contact">
+            Open Contact Page &rarr;
+          </a>
+        </div>
+
+        <div class="contact-card" data-reveal>
+          <div class="contact-visual-col">
+            <div class="contact-poster-card">
+              <img src="assets/poster-2026-27.jpg" alt="Purple Knights 2026-27 Bookings Now Open — 7604857574" class="contact-poster-img">
+            </div>
+          </div>
+
+          <div class="contact-info-col">
+            <div class="contact-meta-grid">
+              <div class="contact-meta-item">
+                <span class="contact-meta-label">Service Area</span>
+                <span class="contact-meta-value">Tiruchirappalli (Trichy), Perambalur &amp; Surrounding Areas</span>
+              </div>
+              <div class="contact-meta-item">
+                <span class="contact-meta-label">Direct Phone / WhatsApp</span>
+                <a class="contact-phone-link" href="tel:+917604857574">+91 76048 57574</a>
+                <span class="contact-admin-note">Admin: @ft__divazx &bull; Official IG: @_purple.knights_</span>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a
+                class="btn btn-gold btn-lg"
+                id="contact-whatsapp-btn"
+                href="https://wa.me/917604857574"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Enquire on WhatsApp (+91 76048 57574)
+              </a>
+              <a
+                class="btn btn-secondary btn-lg"
+                href="https://www.instagram.com/_purple.knights_/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Follow @_purple.knights_ on Instagram
+              </a>
+              <a class="btn btn-primary btn-lg" href="#build-package" data-route="build-package">
+                Open Custom Package Builder
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated Page Footer Navigator (Visible ONLY when viewing an individual page) -->
+    <nav class="single-page-pager" id="single-page-pager" aria-label="Page switcher" hidden>
+      <div class="container pager-inner">
+        <a class="btn btn-secondary" href="#home" data-route="home">View All Sections on Home</a>
+        <div class="pager-next-group">
+          <a class="btn btn-gold" id="pager-next-btn" href="#build-package" data-route="build-package">Next: Build Package &rarr;</a>
+        </div>
+      </div>
+    </nav>
+  </main>
+
+  <!-- Photo Lightbox Modal for Gallery Previews -->
+  <div class="lightbox-modal" id="lightbox-modal" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close-btn" aria-label="Close preview">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+          <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div class="lightbox-media">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+      <div class="lightbox-body">
+        <span class="eyebrow" id="lightbox-category"></span>
+        <h3 class="lightbox-title" id="lightbox-title"></h3>
+        <p class="lightbox-desc" id="lightbox-desc"></p>
+        <div class="lightbox-actions">
+          <a class="btn btn-gold" id="lightbox-ig-link" href="https://www.instagram.com/_purple.knights_/" target="_blank" rel="noopener noreferrer">
+            Watch Reel / Post on Instagram
+          </a>
+          <a class="btn btn-secondary" href="#build-package" data-route="build-package" data-lightbox-close>
+            Book Similar Experience
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand-lockup" href="#home" data-route="home">
+          <span class="brand-logo-ring">
+            <img src="assets/logo.jpg" alt="Purple Knights logo" width="40" height="40" class="brand-logo-img">
+          </span>
+          <span class="brand-text">
+            <span class="brand-wordmark">PURPLE KNIGHTS</span>
+            <span class="brand-sub">Tradition. Energy. Celebration.</span>
+          </span>
+        </a>
+        <p class="footer-description">
+          High-energy event entertainment combining traditional Kerala Chenda Melam, DJ &amp; fusion sets, 12ft mascot shows, car surprise packages and catering across Tamil Nadu.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Pages</h2>
+        <ul class="footer-links">
+          <li><a href="#home" data-route="home">Home (All Overview)</a></li>
+          <li><a href="#services" data-route="services">Services</a></li>
+          <li><a href="#how-it-works" data-route="how-it-works">How It Works</a></li>
+          <li><a href="#build-package" data-route="build-package">Build Your Package</a></li>
+          <li><a href="#gallery" data-route="gallery">Gallery</a></li>
+          <li><a href="#contact" data-route="contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Service Area</h2>
+        <ul class="footer-list">
+          <li>Tiruchirappalli (Trichy)</li>
+          <li>Perambalur</li>
+          <li>Surrounding areas</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Connect</h2>
+        <ul class="footer-links">
+          <li><a href="tel:+917604857574">+91 76048 57574</a></li>
+          <li>
+            <a href="https://www.instagram.com/_purple.knights_/" target="_blank" rel="noopener noreferrer">
+              Instagram (@_purple.knights_)
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/ft__divazx/" target="_blank" rel="noopener noreferrer">
+              Admin (@ft__divazx)
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-copy">
+        &copy; <span id="current-year"></span> Purple Knights. All rights reserved.
+      </p>
+      <p class="footer-tagline">Tradition &bull; Taste &bull; Beats &bull; Celebration</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Quick-Navigation Dock (Visible on Mobile & Tablet) -->
+  <nav class="mobile-bottom-dock" aria-label="Quick page navigation">
+    <a class="dock-item is-active" href="#home" data-route="home">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+        <path d="M4 10.5L12 4L20 10.5V19.5C20 20.1 19.6 20.5 19 20.5H5C4.4 20.5 4 20.1 4 19.5V10.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      </svg>
+      <span>Home</span>
+    </a>
+    <a class="dock-item" href="#services" data-route="services">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+        <rect x="4" y="4" width="7" height="7" rx="1.8" stroke="currentColor" stroke-width="1.8"/>
+        <rect x="13" y="4" width="7" height="7" rx="1.8" stroke="currentColor" stroke-width="1.8"/>
+        <rect x="4" y="13" width="7" height="7" rx="1.8" stroke="currentColor" stroke-width="1.8"/>
+        <rect x="13" y="13" width="7" height="7" rx="1.8" stroke="currentColor" stroke-width="1.8"/>
+      </svg>
+      <span>Services</span>
+    </a>
+    <a class="dock-item dock-item-highlight" href="#build-package" data-route="build-package">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+        <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span>Package</span>
+    </a>
+    <a class="dock-item" href="#gallery" data-route="gallery">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+        <rect x="4" y="4" width="16" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M10 9L16 12L10 15V9Z" fill="currentColor"/>
+      </svg>
+      <span>Gallery</span>
+    </a>
+    <a class="dock-item" href="#contact" data-route="contact">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+        <path d="M6.5 4.5H9.5L11 8.5L9 10C10.2 12.4 11.6 13.8 14 15L15.5 13L19.5 14.5V17.5C19.5 18.6 18.6 19.5 17.5 19.5C10.6 19.1 4.9 13.4 4.5 6.5C4.5 5.4 5.4 4.5 6.5 4.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      </svg>
+      <span>Contact</span>
+    </a>
+  </nav>
+</body>
+</html>
