@@ -46,6 +46,12 @@
       tag: "04 • CAR SURPRISE PACKAGES",
       caption: "Illuminated Trunk Reveals with Balloons & Fairy Lights",
       alt: "Purple Knights decorated anniversary car surprise boot"
+    },
+    {
+      src: "assets/catering-feast.jpg",
+      tag: "05 • EVENT CATERING",
+      caption: "Traditional Banana-Leaf Feasts & Wedding Hospitality",
+      alt: "Traditional South Indian banana-leaf catering feast with biryani, starters, curries and sweets"
     }
   ];
 
@@ -91,8 +97,9 @@
       number: "05",
       title: "Catering",
       description:
-        "Food arrangements and event catering services tailored for weddings, receptions and family gatherings.",
-      imageSrc: null,
+        "Traditional South Indian banana-leaf feasts, biryani spreads and full event catering arrangements for weddings and celebrations.",
+      imageSrc: "assets/catering-feast.jpg",
+      imageAlt: "Traditional South Indian banana-leaf catering feast with biryani, starters, curries and sweets",
       todoLabel: "Catering menu & pricing confirmed on enquiry"
     }
   ];
@@ -157,6 +164,16 @@
       mediaUrl: "https://www.instagram.com/_purple.knights_/reel/DgidohvzBVb/",
       description: "Warm fairy-light car boot surprise with gold banner and purple-gold balloons.",
       alt: "Decorated open car boot with Happy Anniversary banner and balloons"
+    },
+    {
+      title: "Traditional Banana-Leaf Catering Feast",
+      mediaType: "Photo",
+      filterCategory: "Catering",
+      category: "Catering",
+      imageSrc: "assets/catering-feast.jpg",
+      mediaUrl: INSTAGRAM_PROFILE_URL,
+      description: "Complete South Indian wedding & event banana-leaf spread with biryani, starters, parotta, curries and sweets.",
+      alt: "Traditional South Indian banana-leaf catering feast"
     },
     {
       title: "Festival Street Celebration",
