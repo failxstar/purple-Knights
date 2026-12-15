@@ -1,22 +1,16 @@
 # Purple Knights — Event Entertainment All Over India
 
-> Tradition. Energy. Celebration.
-> Official website: https://purple-knights.vercel.app/
-> Instagram: https://www.instagram.com/_purple.knights_/
-> Booking Phone / WhatsApp: +91 76048 57574
+> Tradition. Energy. Celebration. Official pan-India event entertainment website for Kerala Chenda Melam, DJ & Fusion, Teddy Works & Mascot Shows, Car Surprise Packages, and Event Catering.
 
-## About Purple Knights
-Purple Knights is a full-service event entertainment and celebration team available all over India for weddings, receptions, birthdays, anniversaries, temple festivals, and college or corporate events.
+## Core Pages
+- [Purple Knights Home](https://purple-knights.vercel.app/): Main overview, 28 Instagram Reels & event gallery, custom WhatsApp package builder, and direct contact (+91 76048 57574).
+- [Kerala Chenda Melam](https://purple-knights.vercel.app/kerala-chenda-melam.html): Traditional Kerala Chenda Melam percussion troupes for weddings, processions, festivals, and VIP entrances all over India.
+- [DJ & Chenda Fusion](https://purple-knights.vercel.app/dj-fusion.html): High-energy DJ consoles, sound systems, stage lighting, and live DJ + Chenda Melam fusion sets.
+- [Teddy Works & Mascot Shows](https://purple-knights.vercel.app/teddy-mascot-shows.html): All types and varieties of Teddy Bears and costumed mascot characters arranged, including 12ft Giant Purple Teddy.
+- [Car Surprise Packages](https://purple-knights.vercel.app/car-surprise.html): Decorated car trunk surprises with fairy lights, balloons, celebration banners, and gift hampers.
+- [Event Catering Services](https://purple-knights.vercel.app/catering-service.html): Traditional South Indian banana-leaf feasts, biryani spreads, and celebration hospitality.
+- [Event Planning Guides](https://purple-knights.vercel.app/blog.html): Practical wedding, birthday, mascot, car surprise, and catering planning checklists.
 
-## Dedicated Service Pages
-- **Kerala Chenda Melam**: https://purple-knights.vercel.app/kerala-chenda-melam.html — Traditional Kerala Chenda Melam percussion troupes for weddings, processions, and grand entrances.
-- **DJ & Fusion**: https://purple-knights.vercel.app/dj-fusion.html — Professional DJ setups, audio rigs, lighting, and live DJ + Chenda Melam fusion performances.
-- **Teddy Works & Mascot Shows (All Varieties)**: https://purple-knights.vercel.app/teddy-mascot-shows.html — All types of Teddy Bears and Mascot characters arranged, including 12ft Giant Purple Teddy and custom costumes.
-- **Car Surprise Packages**: https://purple-knights.vercel.app/car-surprise.html — Decorated car trunk reveals with fairy lights, metallic balloons, banners, and gift hampers.
-- **Event Catering Services**: https://purple-knights.vercel.app/catering-service.html — Traditional South Indian banana-leaf catering feasts, biryani spreads, and celebration dining.
-- **Event Planning Guides (Blog)**: https://purple-knights.vercel.app/blog.html — Practical wedding, birthday, mascot, car surprise, and catering planning checklists.
-
-## Direct Booking
-- Website Package Builder: https://purple-knights.vercel.app/#build-package
-- WhatsApp / Call: +91 76048 57574
-- Official Instagram: https://www.instagram.com/_purple.knights_/
+## Direct Contact & Social
+- [Instagram (@_purple.knights_)](https://www.instagram.com/_purple.knights_/): Official Reels, performance highlights, and 2026-27 booking updates.
+- [WhatsApp Booking (+91 76048 57574)](https://wa.me/917604857574): Direct availability, combo quotes, and event enquiries across India.
