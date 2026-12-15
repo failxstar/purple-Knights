@@ -13,6 +13,13 @@
   const WHATSAPP_NUMBER = "917604857574";
   const INSTAGRAM_PROFILE_URL = "https://www.instagram.com/_purple.knights_/";
 
+  /**
+   * Google Analytics 4 (GA4) Measurement ID.
+   * TODO: Paste your GA4 ID from https://analytics.google.com (e.g. "G-XXXXXXXXXX")
+   * to enable live pageview and WhatsApp conversion tracking.
+   */
+  const GA4_MEASUREMENT_ID = "";
+
   const PAGE_ORDER = [
     { id: "home", label: "Home" },
     { id: "services", label: "Services" },
@@ -443,6 +450,29 @@
 
   function formatWhatsAppUrl(messageText) {
     return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(messageText)}`;
+  }
+
+  function initGoogleAnalytics() {
+    if (!GA4_MEASUREMENT_ID || !/^G-[A-Z0-9]+$/i.test(GA4_MEASUREMENT_ID)) {
+      return;
+    }
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function gtag() {
+      window.dataLayer.push(arguments);
+    };
+    window.gtag("js", new Date());
+    window.gtag("config", GA4_MEASUREMENT_ID);
+
+    const script = document.createElement("script");
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA4_MEASUREMENT_ID)}`;
+    document.head.appendChild(script);
+  }
+
+  function trackAnalyticsEvent(eventName, params = {}) {
+    if (typeof window.gtag === "function") {
+      window.gtag("event", eventName, params);
+    }
   }
 
   function initCurrentYear() {
@@ -964,6 +994,7 @@
       selectedServiceIds.delete(serviceId);
     } else {
       selectedServiceIds.add(serviceId);
+      trackAnalyticsEvent("service_selected", { service_id: serviceId });
     }
     syncServiceSelectionUI();
   }
@@ -1183,6 +1214,10 @@
 
     modal.hidden = false;
     document.body.style.overflow = "hidden";
+    trackAnalyticsEvent("gallery_reel_opened", {
+      title: item.title,
+      category: item.category
+    });
     if (closeBtn) closeBtn.focus();
   }
 
@@ -1373,6 +1408,10 @@
       if (whatsappFallback) whatsappFallback.href = whatsappUrl;
       if (whatsappResult) whatsappResult.hidden = false;
 
+      trackAnalyticsEvent("package_enquiry_prepared", {
+        service_count: selectedServices.length
+      });
+
       window.open(whatsappUrl, "_blank", "noopener,noreferrer");
     });
   }
@@ -1395,6 +1434,8 @@
       return;
     }
 
+    document.documentElement.classList.add("js-reveal");
+
     const observer = new IntersectionObserver(
       (entries, obs) => {
         entries.forEach((entry) => {
@@ -1407,10 +1448,18 @@
       { threshold: 0.1, rootMargin: "0px 0px -30px 0px" }
     );
 
-    targets.forEach((el) => observer.observe(el));
+    targets.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.96) {
+        el.classList.add("is-visible");
+      } else {
+        observer.observe(el);
+      }
+    });
   }
 
   function init() {
+    initGoogleAnalytics();
     initCurrentYear();
     initStickyHeader();
     initStageCanvasFX();

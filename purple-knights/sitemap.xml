@@ -65,4 +65,14 @@
       <image:title>Purple Knights Event Catering Service</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://purple-knights.vercel.app/blog.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://purple-knights.vercel.app/assets/poster-combo.jpg</image:loc>
+      <image:title>Purple Knights Event Planning Guides</image:title>
+    </image:image>
+  </url>
 </urlset>

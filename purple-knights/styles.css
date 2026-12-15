@@ -2328,11 +2328,16 @@ body:not([data-active-page="home"]) .page-section {
   letter-spacing: 0.08em;
 }
 
-/* Scroll Reveals */
+/* Scroll Reveals (visible by default for no-JS resilience; progressive enhancement via .js-reveal) */
 [data-reveal] {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.js-reveal [data-reveal]:not(.is-visible) {
   opacity: 0;
   transform: translateY(20px);
-  transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 [data-reveal].is-visible {
@@ -2341,8 +2346,8 @@ body:not([data-active-page="home"]) .page-section {
 }
 
 .services-grid .service-card {
-  opacity: 0;
-  transform: translateY(20px);
+  opacity: 1;
+  transform: none;
   transition:
     opacity 0.5s ease,
     transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
@@ -2351,9 +2356,72 @@ body:not([data-active-page="home"]) .page-section {
   transition-delay: calc(var(--stagger-index, 0) * 75ms);
 }
 
+html.js-reveal .services-grid:not(.is-visible) .service-card {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
 .services-grid.is-visible .service-card {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* Blog / Event Guides Layout */
+.blog-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.blog-article {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  padding: clamp(20px, 3.5vw, 32px);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(155deg, rgba(28, 20, 46, 0.94), rgba(16, 11, 26, 0.98));
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-stage);
+}
+
+.blog-article-media {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid rgba(245, 197, 66, 0.35);
+}
+
+.blog-article-media img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center 24%;
+}
+
+.blog-article-body h2 {
+  margin: 8px 0 12px;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  line-height: 1.22;
+}
+
+.blog-article-body p {
+  margin: 0 0 14px;
+  color: var(--muted);
+}
+
+.blog-article-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+@media (min-width: 1024px) {
+  .blog-article {
+    grid-template-columns: 360px 1fr;
+    align-items: center;
+  }
 }
 
 @keyframes fadeUpIn {

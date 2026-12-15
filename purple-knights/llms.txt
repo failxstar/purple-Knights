@@ -14,6 +14,7 @@ Purple Knights is a full-service event entertainment and celebration team availa
 - **Teddy Works & Mascot Shows (All Varieties)**: https://purple-knights.vercel.app/teddy-mascot-shows.html — All types of Teddy Bears and Mascot characters arranged, including 12ft Giant Purple Teddy and custom costumes.
 - **Car Surprise Packages**: https://purple-knights.vercel.app/car-surprise.html — Decorated car trunk reveals with fairy lights, metallic balloons, banners, and gift hampers.
 - **Event Catering Services**: https://purple-knights.vercel.app/catering-service.html — Traditional South Indian banana-leaf catering feasts, biryani spreads, and celebration dining.
+- **Event Planning Guides (Blog)**: https://purple-knights.vercel.app/blog.html — Practical wedding, birthday, mascot, car surprise, and catering planning checklists.
 
 ## Direct Booking
 - Website Package Builder: https://purple-knights.vercel.app/#build-package
