@@ -9,37 +9,60 @@
     <image:image>
       <image:loc>https://purple-knights.vercel.app/assets/logo.jpg</image:loc>
       <image:title>Purple Knights Official Logo</image:title>
-      <image:caption>Purple Knights Event Entertainment All Over India</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://purple-knights.vercel.app/assets/chenda-outdoor.jpg</image:loc>
-      <image:title>Purple Knights Kerala Chenda Melam Troupe</image:title>
-      <image:caption>Best Kerala Chenda Melam percussion performances for weddings and grand events</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://purple-knights.vercel.app/assets/dj-console.jpg</image:loc>
-      <image:title>Purple Knights DJ and Fusion Console</image:title>
-      <image:caption>Best DJ and Chenda Melam fusion sound and stage lighting setup</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://purple-knights.vercel.app/assets/teddy-mascot.jpg</image:loc>
-      <image:title>Purple Knights 12ft Teddy and Mascot Shows</image:title>
-      <image:caption>All varieties of Teddy Works and Mascot characters for events all over India</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://purple-knights.vercel.app/assets/car-surprise.jpg</image:loc>
-      <image:title>Purple Knights Car Surprise Packages</image:title>
-      <image:caption>Birthday, anniversary and proposal car trunk surprise decorations</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://purple-knights.vercel.app/assets/catering-feast.jpg</image:loc>
-      <image:title>Purple Knights Event Catering Service</image:title>
-      <image:caption>Traditional South Indian banana-leaf catering feast for weddings and celebrations</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://purple-knights.vercel.app/assets/poster-2026-27.jpg</image:loc>
-      <image:title>Purple Knights 2026-27 Bookings Open</image:title>
-      <image:caption>Book Purple Knights event entertainment all over India</image:caption>
+      <image:title>Purple Knights 2026-27 Bookings Open All Over India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://purple-knights.vercel.app/kerala-chenda-melam.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://purple-knights.vercel.app/assets/chenda-outdoor.jpg</image:loc>
+      <image:title>Purple Knights Kerala Chenda Melam Troupe</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://purple-knights.vercel.app/dj-fusion.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://purple-knights.vercel.app/assets/dj-console.jpg</image:loc>
+      <image:title>Purple Knights DJ and Chenda Fusion Console</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://purple-knights.vercel.app/teddy-mascot-shows.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://purple-knights.vercel.app/assets/teddy-mascot.jpg</image:loc>
+      <image:title>Purple Knights Teddy Works and 12ft Mascot Shows</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://purple-knights.vercel.app/car-surprise.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://purple-knights.vercel.app/assets/car-surprise.jpg</image:loc>
+      <image:title>Purple Knights Car Surprise Packages</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://purple-knights.vercel.app/catering-service.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://purple-knights.vercel.app/assets/catering-feast.jpg</image:loc>
+      <image:title>Purple Knights Event Catering Service</image:title>
     </image:image>
   </url>
 </urlset>

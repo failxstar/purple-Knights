@@ -60,6 +60,7 @@
       id: "chenda-melam",
       number: "01",
       title: "Kerala Chenda Melam",
+      detailUrl: "kerala-chenda-melam.html",
       description:
         "Traditional Kerala percussion performances for weddings, temple processions, college events and grand entrances.",
       imageSrc: "assets/chenda-outdoor.jpg",
@@ -69,6 +70,7 @@
       id: "dj-fusion",
       number: "02",
       title: "DJ & Fusion",
+      detailUrl: "dj-fusion.html",
       description:
         "Energetic DJ sets and live Chenda Melam fusion performances blending traditional rhythm with club-grade beats and lighting.",
       imageSrc: "assets/dj-console.jpg",
@@ -78,6 +80,7 @@
       id: "mascot-shows",
       number: "03",
       title: "Mascot & Teddy Shows",
+      detailUrl: "teddy-mascot-shows.html",
       description:
         "All types and varieties of Teddy Bears and Mascot characters can be arranged—including our signature 12ft Giant Purple Teddy and custom character costumes for birthdays, weddings and grand events.",
       imageSrc: "assets/teddy-mascot.jpg",
@@ -88,6 +91,7 @@
       id: "car-surprise",
       number: "04",
       title: "Car Surprise Packages",
+      detailUrl: "car-surprise.html",
       description:
         "Custom decorated surprise car trunk setups with fairy lights, metallic balloons, banners and celebration hampers.",
       imageSrc: "assets/car-surprise.jpg",
@@ -97,6 +101,7 @@
       id: "catering",
       number: "05",
       title: "Catering",
+      detailUrl: "catering-service.html",
       description:
         "Traditional South Indian banana-leaf feasts, biryani spreads and full event catering arrangements for weddings and celebrations.",
       imageSrc: "assets/catering-feast.jpg",
@@ -890,7 +895,19 @@
         toggleServiceSelection(service.id);
       });
 
-      content.append(copy, selectBtn);
+      const actionsWrap = document.createElement("div");
+      actionsWrap.className = "service-card-actions";
+      actionsWrap.appendChild(selectBtn);
+
+      if (service.detailUrl) {
+        const detailLink = document.createElement("a");
+        detailLink.className = "service-detail-link";
+        detailLink.href = service.detailUrl;
+        detailLink.textContent = `Explore ${service.title} →`;
+        actionsWrap.appendChild(detailLink);
+      }
+
+      content.append(copy, actionsWrap);
       card.append(media, content);
       grid.appendChild(card);
     });

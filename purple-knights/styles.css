@@ -1334,6 +1334,115 @@ body:not([data-active-page="home"]) .page-section {
 }
 
 /* ==========================================================================
+   Dedicated SEO Service Landing Pages
+   ========================================================================== */
+.service-seo-hero {
+  padding-block: clamp(36px, 5vw, 68px) clamp(28px, 4vw, 48px);
+}
+
+.service-seo-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.service-seo-media {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1.5px solid var(--border-strong);
+  box-shadow: var(--shadow-stage);
+  background: var(--surface);
+}
+
+.service-seo-media img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.service-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.service-detail-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(245, 197, 66, 0.35);
+  color: var(--gold);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.service-detail-link:hover {
+  background: rgba(245, 197, 66, 0.14);
+  border-color: var(--gold);
+}
+
+.service-seo-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-block: 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.service-seo-list li {
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.service-seo-list strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--gold);
+}
+
+.breadcrumb-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.breadcrumb-nav a {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+.breadcrumb-nav a:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  .service-seo-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .service-seo-grid {
+    grid-template-columns: 1.08fr 0.92fr;
+  }
+}
+
+/* ==========================================================================
    How It Works & Combo Banner
    ========================================================================== */
 .process-section {
@@ -2316,11 +2425,14 @@ body:not([data-active-page="home"]) .page-section {
   }
 
   .footer-grid {
-    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (min-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr;
+  }
   .primary-nav {
     display: block;
   }

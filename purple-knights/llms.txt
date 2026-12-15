@@ -8,15 +8,12 @@
 ## About Purple Knights
 Purple Knights is a full-service event entertainment and celebration team available all over India for weddings, receptions, birthdays, anniversaries, temple festivals, and college or corporate events.
 
-## Core Services
-- **Kerala Chenda Melam**: Traditional Kerala Chenda Melam percussion troupes for weddings, processions, and grand entrances.
-- **DJ & Fusion**: Professional DJ setups, audio rigs, lighting, and live DJ + Chenda Melam fusion performances.
-- **Teddy Works & Mascot Shows (All Varieties)**: All types of Teddy Bears and Mascot characters arranged—including the signature 12ft Giant Purple Teddy and custom character costumes.
-- **Car Surprise Packages**: Decorated car trunk reveals with fairy lights, metallic balloons, banners, and gift hampers for birthdays, anniversaries, and proposals.
-- **Event Catering Services**: Traditional South Indian banana-leaf catering feasts, biryani spreads, and celebration food arrangements.
-
-## Service Area
-Available All Over India (Pan-India Bookings).
+## Dedicated Service Pages
+- **Kerala Chenda Melam**: https://purple-knights.vercel.app/kerala-chenda-melam.html — Traditional Kerala Chenda Melam percussion troupes for weddings, processions, and grand entrances.
+- **DJ & Fusion**: https://purple-knights.vercel.app/dj-fusion.html — Professional DJ setups, audio rigs, lighting, and live DJ + Chenda Melam fusion performances.
+- **Teddy Works & Mascot Shows (All Varieties)**: https://purple-knights.vercel.app/teddy-mascot-shows.html — All types of Teddy Bears and Mascot characters arranged, including 12ft Giant Purple Teddy and custom costumes.
+- **Car Surprise Packages**: https://purple-knights.vercel.app/car-surprise.html — Decorated car trunk reveals with fairy lights, metallic balloons, banners, and gift hampers.
+- **Event Catering Services**: https://purple-knights.vercel.app/catering-service.html — Traditional South Indian banana-leaf catering feasts, biryani spreads, and celebration dining.
 
 ## Direct Booking
 - Website Package Builder: https://purple-knights.vercel.app/#build-package
