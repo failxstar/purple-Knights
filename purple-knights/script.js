@@ -420,7 +420,7 @@
       imageSrc: "assets/poster-2026-27.jpg",
       mediaUrl: "https://www.instagram.com/_purple.knights_/p/De5Vb29y2Vy/",
       embedUrl: null,
-      description: "Official Purple Knights crest poster for 2026-27 event bookings across Tamil Nadu.",
+      description: "Official Purple Knights crest poster for 2026-27 event bookings all over India.",
       alt: "Purple Knights 2026-27 bookings open poster with knight helmet emblem"
     }
   ];
@@ -1238,7 +1238,7 @@
       `Name: ${name}`,
       `Phone / WhatsApp: ${phone}`,
       `Event Date: ${eventDate || "Not decided yet"}`,
-      `Event Location: ${eventLocation || "Trichy / Perambalur (to be confirmed)"}`,
+      `Event Location: ${eventLocation || "All Over India (to be confirmed)"}`,
       "",
       "Selected Services:",
       selectedText
@@ -1274,7 +1274,7 @@
     if (locationInput && summaryLocation) {
       locationInput.addEventListener("input", () => {
         summaryLocation.textContent =
-          locationInput.value.trim() || "Trichy / Perambalur (Not specified)";
+          locationInput.value.trim() || "All Over India (Not specified)";
       });
     }
 
