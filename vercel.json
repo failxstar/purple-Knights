@@ -2,6 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "",
   "outputDirectory": "purple-knights",
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/kerala-chenda-melam", "destination": "/kerala-chenda-melam.html", "permanent": true },
+    { "source": "/dj-fusion", "destination": "/dj-fusion.html", "permanent": true },
+    { "source": "/teddy-mascot-shows", "destination": "/teddy-mascot-shows.html", "permanent": true },
+    { "source": "/car-surprise", "destination": "/car-surprise.html", "permanent": true },
+    { "source": "/catering-service", "destination": "/catering-service.html", "permanent": true },
+    { "source": "/blog", "destination": "/blog.html", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",

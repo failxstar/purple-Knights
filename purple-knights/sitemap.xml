@@ -3,75 +3,79 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://purple-knights.vercel.app/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://purple-knights.vercel.app/assets/logo.jpg</image:loc>
+      <image:loc>https://purple-knights.vercel.app/assets/logo.webp</image:loc>
       <image:title>Purple Knights Official Logo</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://purple-knights.vercel.app/assets/poster-2026-27.jpg</image:loc>
+      <image:loc>https://purple-knights.vercel.app/assets/chenda-outdoor.webp</image:loc>
+      <image:title>Purple Knights Kerala Chenda Melam Hero Showcase</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://purple-knights.vercel.app/assets/poster-2026-27.webp</image:loc>
       <image:title>Purple Knights 2026-27 Bookings Open All Over India</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://purple-knights.vercel.app/kerala-chenda-melam.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://purple-knights.vercel.app/assets/chenda-outdoor.jpg</image:loc>
+      <image:loc>https://purple-knights.vercel.app/assets/chenda-outdoor.webp</image:loc>
       <image:title>Purple Knights Kerala Chenda Melam Troupe</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://purple-knights.vercel.app/dj-fusion.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://purple-knights.vercel.app/assets/dj-console.jpg</image:loc>
+      <image:loc>https://purple-knights.vercel.app/assets/dj-console.webp</image:loc>
       <image:title>Purple Knights DJ and Chenda Fusion Console</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://purple-knights.vercel.app/teddy-mascot-shows.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://purple-knights.vercel.app/assets/teddy-mascot.jpg</image:loc>
+      <image:loc>https://purple-knights.vercel.app/assets/teddy-mascot.webp</image:loc>
       <image:title>Purple Knights Teddy Works and 12ft Mascot Shows</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://purple-knights.vercel.app/car-surprise.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://purple-knights.vercel.app/assets/car-surprise.jpg</image:loc>
+      <image:loc>https://purple-knights.vercel.app/assets/car-surprise.webp</image:loc>
       <image:title>Purple Knights Car Surprise Packages</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://purple-knights.vercel.app/catering-service.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://purple-knights.vercel.app/assets/catering-feast.jpg</image:loc>
+      <image:loc>https://purple-knights.vercel.app/assets/catering-feast.webp</image:loc>
       <image:title>Purple Knights Event Catering Service</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://purple-knights.vercel.app/blog.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://purple-knights.vercel.app/assets/poster-combo.jpg</image:loc>
+      <image:loc>https://purple-knights.vercel.app/assets/poster-combo.webp</image:loc>
       <image:title>Purple Knights Event Planning Guides</image:title>
     </image:image>
   </url>
