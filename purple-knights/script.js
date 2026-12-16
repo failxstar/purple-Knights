@@ -14,11 +14,25 @@
   const INSTAGRAM_PROFILE_URL = "https://www.instagram.com/_purple.knights_/";
 
   /**
-   * Google Analytics 4 (GA4) Measurement ID.
-   * TODO: Paste your GA4 ID from https://analytics.google.com (e.g. "G-XXXXXXXXXX")
-   * to enable live pageview and WhatsApp conversion tracking.
+   * Google Analytics 4 (GA4) Measurement ID (https://analytics.google.com).
+   * Initialized once per page load via official gtag.js with Consent Mode v2.
    */
-  const GA4_MEASUREMENT_ID = "";
+  const GA4_MEASUREMENT_ID = "G-53Y386FF3J";
+  const CONSENT_COOKIE_NAME = "pk_analytics_consent";
+  const PII_PARAM_KEYS = new Set([
+    "name",
+    "customerName",
+    "customer_name",
+    "phone",
+    "customerPhone",
+    "customer_phone",
+    "email",
+    "message",
+    "eventMessage",
+    "additional_message"
+  ]);
+  let analyticsConsentState = "denied";
+  let hasExplicitConsentChoice = false;
 
   const PAGE_ORDER = [
     { id: "home", label: "Home" },
@@ -452,26 +466,288 @@
     return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(messageText)}`;
   }
 
+  function hasPrivacyOptOutSignal() {
+    try {
+      return (
+        window.navigator?.globalPrivacyControl === true ||
+        window.navigator?.doNotTrack === "1" ||
+        window.doNotTrack === "1" ||
+        window.navigator?.msDoNotTrack === "1"
+      );
+    } catch {
+      return false;
+    }
+  }
+
+  function readConsentPreferenceCookie() {
+    try {
+      const pairs = document.cookie ? document.cookie.split(";") : [];
+      for (const pair of pairs) {
+        const [rawKey, ...rest] = pair.trim().split("=");
+        if (rawKey === CONSENT_COOKIE_NAME) {
+          const val = decodeURIComponent(rest.join("="));
+          if (val === "granted" || val === "denied") return val;
+        }
+      }
+    } catch {
+      return null;
+    }
+    return null;
+  }
+
+  function writeConsentPreferenceCookie(value) {
+    try {
+      const secureFlag = window.location.protocol === "https:" ? "; Secure" : "";
+      document.cookie = `${CONSENT_COOKIE_NAME}=${encodeURIComponent(value)}; max-age=15552000; path=/; SameSite=Lax${secureFlag}`;
+    } catch {
+      // Fail gracefully if cookies are disabled
+    }
+  }
+
+  function clearAnalyticsCookies() {
+    try {
+      const host = window.location.hostname;
+      const domainParts = host.split(".");
+      const domains = [host];
+      if (domainParts.length >= 2) {
+        domains.push(`.${domainParts.slice(-2).join(".")}`);
+      }
+      const gaSuffix = GA4_MEASUREMENT_ID.replace(/^G-/i, "");
+      const names = ["_ga", "_gid", `_ga_${gaSuffix}`];
+      names.forEach((name) => {
+        document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; SameSite=Lax`;
+        domains.forEach((domain) => {
+          document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=${domain}; SameSite=Lax`;
+        });
+      });
+    } catch {
+      // Fail gracefully
+    }
+  }
+
+  function resolveInitialConsentState() {
+    if (hasPrivacyOptOutSignal()) {
+      hasExplicitConsentChoice = true;
+      analyticsConsentState = "denied";
+      return "denied";
+    }
+    const stored = readConsentPreferenceCookie();
+    if (stored === "granted" || stored === "denied") {
+      hasExplicitConsentChoice = true;
+      analyticsConsentState = stored;
+      return stored;
+    }
+    hasExplicitConsentChoice = false;
+    analyticsConsentState = "denied";
+    return "denied";
+  }
+
   function initGoogleAnalytics() {
-    if (!GA4_MEASUREMENT_ID || !/^G-[A-Z0-9]+$/i.test(GA4_MEASUREMENT_ID)) {
+    if (
+      !GA4_MEASUREMENT_ID ||
+      !/^G-[A-Z0-9]+$/i.test(GA4_MEASUREMENT_ID) ||
+      window.__purpleKnightsGaInitialized
+    ) {
       return;
     }
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function gtag() {
-      window.dataLayer.push(arguments);
-    };
-    window.gtag("js", new Date());
-    window.gtag("config", GA4_MEASUREMENT_ID);
+    window.__purpleKnightsGaInitialized = true;
 
-    const script = document.createElement("script");
-    script.async = true;
-    script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA4_MEASUREMENT_ID)}`;
-    document.head.appendChild(script);
+    const initialConsent = resolveInitialConsentState();
+
+    window.dataLayer = window.dataLayer || [];
+    if (typeof window.gtag !== "function") {
+      window.gtag = function gtag() {
+        window.dataLayer.push(arguments);
+      };
+    }
+
+    // Consent Mode v2 default MUST be pushed before gtag('js') and gtag('config')
+    window.gtag("consent", "default", {
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied",
+      analytics_storage: initialConsent,
+      wait_for_update: 500
+    });
+    window.gtag("set", "ads_data_redaction", true);
+    window.gtag("set", "url_passthrough", false);
+    window.gtag("js", new Date());
+    window.gtag("config", GA4_MEASUREMENT_ID, {
+      send_page_view: true,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      page_title: document.title,
+      page_location: window.location.href,
+      page_path: window.location.pathname
+    });
+
+    const existingScript = document.querySelector('script[src*="googletagmanager.com/gtag/js"]');
+    if (!existingScript) {
+      const script = document.createElement("script");
+      script.async = true;
+      script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA4_MEASUREMENT_ID)}`;
+      document.head.appendChild(script);
+    }
+  }
+
+  function updateAnalyticsConsent(newState) {
+    if (hasPrivacyOptOutSignal()) {
+      analyticsConsentState = "denied";
+      return;
+    }
+    analyticsConsentState = newState === "granted" ? "granted" : "denied";
+    hasExplicitConsentChoice = true;
+    writeConsentPreferenceCookie(analyticsConsentState);
+
+    if (analyticsConsentState === "denied") {
+      clearAnalyticsCookies();
+    }
+
+    if (typeof window.gtag === "function") {
+      window.gtag("consent", "update", {
+        ad_storage: "denied",
+        ad_user_data: "denied",
+        ad_personalization: "denied",
+        analytics_storage: analyticsConsentState
+      });
+    }
+  }
+
+  function sanitizeAnalyticsParams(params) {
+    const safeParams = {};
+    if (!params || typeof params !== "object") return safeParams;
+    Object.keys(params).forEach((key) => {
+      if (PII_PARAM_KEYS.has(key)) return;
+      const value = params[key];
+      if (value !== undefined && value !== null) {
+        safeParams[key] = value;
+      }
+    });
+    return safeParams;
   }
 
   function trackAnalyticsEvent(eventName, params = {}) {
-    if (typeof window.gtag === "function") {
-      window.gtag("event", eventName, params);
+    if (
+      !GA4_MEASUREMENT_ID ||
+      !eventName ||
+      typeof window.gtag !== "function" ||
+      analyticsConsentState !== "granted" ||
+      hasPrivacyOptOutSignal()
+    ) {
+      return;
+    }
+    window.gtag("event", eventName, {
+      ...sanitizeAnalyticsParams(params),
+      page_path: window.location.pathname
+    });
+  }
+
+  function initAnalyticsEventListeners() {
+    if (window.__purpleKnightsListenersBound) return;
+    window.__purpleKnightsListenersBound = true;
+
+    document.addEventListener("click", (event) => {
+      const link = event.target.closest("a[href]");
+      if (!link) return;
+
+      const href = link.getAttribute("href") || "";
+      if (/^https:\/\/(?:wa\.me|api\.whatsapp\.com)\//i.test(href)) {
+        const location =
+          link.id === "whatsapp-fallback-link"
+            ? "package_fallback"
+            : link.id === "contact-whatsapp-btn"
+              ? "contact_section"
+              : link.closest("footer")
+                ? "footer"
+                : link.closest(".service-detail-hero, .hero")
+                  ? "service_hero"
+                  : "page_cta";
+        trackAnalyticsEvent("whatsapp_click", {
+          link_location: location,
+          link_id: link.id || "whatsapp_link"
+        });
+      } else if (/^tel:/i.test(href)) {
+        const location = link.closest("footer")
+          ? "footer"
+          : link.closest("#contact")
+            ? "contact_section"
+            : "page_cta";
+        trackAnalyticsEvent("phone_click", {
+          link_location: location
+        });
+      }
+    });
+  }
+
+  function initConsentPreferences() {
+    const footerBottom = document.querySelector(".footer-bottom");
+    let bannerEl = null;
+
+    const showBanner = () => {
+      if (!bannerEl) {
+        bannerEl = document.createElement("aside");
+        bannerEl.id = "privacy-consent-banner";
+        bannerEl.className = "consent-banner";
+        bannerEl.setAttribute("role", "region");
+        bannerEl.setAttribute("aria-label", "Analytics and privacy preferences");
+        bannerEl.innerHTML =
+          '<div class="consent-banner-copy">' +
+          '<p class="consent-banner-title">Privacy &amp; Analytics</p>' +
+          '<p class="consent-banner-text">Purple Knights uses Google Analytics 4 to understand visits and booking interest. Ad tracking is disabled and form details are never shared.</p>' +
+          "</div>" +
+          '<div class="consent-banner-actions">' +
+          '<button type="button" class="btn btn-secondary btn-sm" id="consent-decline-btn">Essential Only</button>' +
+          '<button type="button" class="btn btn-gold btn-sm" id="consent-accept-btn">Accept Analytics</button>' +
+          "</div>";
+        document.body.appendChild(bannerEl);
+
+        const acceptBtn = document.getElementById("consent-accept-btn");
+        const declineBtn = document.getElementById("consent-decline-btn");
+        if (acceptBtn) {
+          acceptBtn.addEventListener("click", () => {
+            updateAnalyticsConsent("granted");
+            bannerEl.hidden = true;
+            updateFooterButtonLabel();
+          });
+        }
+        if (declineBtn) {
+          declineBtn.addEventListener("click", () => {
+            updateAnalyticsConsent("denied");
+            bannerEl.hidden = true;
+            updateFooterButtonLabel();
+          });
+        }
+      }
+      bannerEl.hidden = false;
+    };
+
+    const updateFooterButtonLabel = () => {
+      const btn = document.getElementById("footer-privacy-btn");
+      if (!btn) return;
+      if (hasPrivacyOptOutSignal()) {
+        btn.textContent = "Privacy Signal Active (Analytics Off)";
+        btn.disabled = true;
+      } else if (analyticsConsentState === "granted") {
+        btn.textContent = "Privacy & Analytics (On)";
+      } else {
+        btn.textContent = "Privacy & Analytics (Off)";
+      }
+    };
+
+    if (footerBottom && !document.getElementById("footer-privacy-btn")) {
+      const privacyBtn = document.createElement("button");
+      privacyBtn.type = "button";
+      privacyBtn.id = "footer-privacy-btn";
+      privacyBtn.className = "footer-privacy-btn";
+      privacyBtn.addEventListener("click", () => {
+        if (!hasPrivacyOptOutSignal()) showBanner();
+      });
+      footerBottom.appendChild(privacyBtn);
+      updateFooterButtonLabel();
+    }
+
+    if (!hasExplicitConsentChoice && !hasPrivacyOptOutSignal()) {
+      showBanner();
     }
   }
 
@@ -963,6 +1239,11 @@
       checkbox.addEventListener("change", () => {
         if (checkbox.checked) {
           selectedServiceIds.add(service.id);
+          trackAnalyticsEvent("service_selected", {
+            service_id: service.id,
+            service_title: service.title,
+            source: "package_checkbox"
+          });
         } else {
           selectedServiceIds.delete(service.id);
         }
@@ -994,7 +1275,12 @@
       selectedServiceIds.delete(serviceId);
     } else {
       selectedServiceIds.add(serviceId);
-      trackAnalyticsEvent("service_selected", { service_id: serviceId });
+      const matched = SERVICES.find((s) => s.id === serviceId);
+      trackAnalyticsEvent("service_selected", {
+        service_id: serviceId,
+        service_title: matched ? matched.title : serviceId,
+        source: "service_card"
+      });
     }
     syncServiceSelectionUI();
   }
@@ -1216,7 +1502,9 @@
     document.body.style.overflow = "hidden";
     trackAnalyticsEvent("gallery_reel_opened", {
       title: item.title,
-      category: item.category
+      category: item.category,
+      media_type: item.mediaType,
+      has_embed: Boolean(item.embedUrl)
     });
     if (closeBtn) closeBtn.focus();
   }
@@ -1322,6 +1610,17 @@
     const summaryDate = document.getElementById("summary-date");
     const whatsappResult = document.getElementById("whatsapp-result");
     const whatsappFallback = document.getElementById("whatsapp-fallback-link");
+    let latestPreparedWhatsappUrl = "";
+
+    if (whatsappFallback) {
+      whatsappFallback.href = `https://wa.me/${WHATSAPP_NUMBER}`;
+      whatsappFallback.addEventListener("click", (event) => {
+        if (latestPreparedWhatsappUrl) {
+          event.preventDefault();
+          window.open(latestPreparedWhatsappUrl, "_blank", "noopener,noreferrer");
+        }
+      });
+    }
 
     if (locationInput && summaryLocation) {
       locationInput.addEventListener("input", () => {
@@ -1405,10 +1704,20 @@
       });
 
       const whatsappUrl = formatWhatsAppUrl(enquiryMessage);
-      if (whatsappFallback) whatsappFallback.href = whatsappUrl;
+      latestPreparedWhatsappUrl = whatsappUrl;
       if (whatsappResult) whatsappResult.hidden = false;
 
       trackAnalyticsEvent("package_enquiry_prepared", {
+        service_count: selectedServices.length,
+        services_selected: selectedServices.map((s) => s.id).join(",") || "none",
+        has_event_date: Boolean(eventDate),
+        has_event_location: Boolean(eventLocation),
+        has_additional_message: Boolean(additionalMessage)
+      });
+
+      trackAnalyticsEvent("contact_form_submit", {
+        form_id: "package-form",
+        form_destination: "whatsapp",
         service_count: selectedServices.length
       });
 
@@ -1460,6 +1769,8 @@
 
   function init() {
     initGoogleAnalytics();
+    initAnalyticsEventListeners();
+    initConsentPreferences();
     initCurrentYear();
     initStickyHeader();
     initStageCanvasFX();
