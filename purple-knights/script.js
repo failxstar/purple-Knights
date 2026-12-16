@@ -14,10 +14,11 @@
   const INSTAGRAM_PROFILE_URL = "https://www.instagram.com/_purple.knights_/";
 
   /**
-   * Google Analytics 4 (GA4) Measurement ID (https://analytics.google.com).
-   * Initialized once per page load via official gtag.js with Consent Mode v2.
+   * Google Analytics 4 (GA4) Measurement ID & Google Tag Manager Container ID.
+   * Initialized once per page load via official Google scripts with Consent Mode v2.
    */
   const GA4_MEASUREMENT_ID = "G-53Y386FF3J";
+  const GTM_CONTAINER_ID = "GTM-WXGK2ZDD";
   const CONSENT_COOKIE_NAME = "pk_analytics_consent";
   const PII_PARAM_KEYS = new Set([
     "name",
@@ -587,6 +588,33 @@
       script.async = true;
       script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA4_MEASUREMENT_ID)}`;
       document.head.appendChild(script);
+    }
+
+    initGoogleTagManager();
+  }
+
+  function initGoogleTagManager() {
+    if (
+      !GTM_CONTAINER_ID ||
+      !/^GTM-[A-Z0-9]+$/i.test(GTM_CONTAINER_ID) ||
+      window.__purpleKnightsGtmInitialized
+    ) {
+      return;
+    }
+    window.__purpleKnightsGtmInitialized = true;
+
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      "gtm.start": new Date().getTime(),
+      event: "gtm.js"
+    });
+
+    const existingGtm = document.querySelector('script[src*="googletagmanager.com/gtm.js"]');
+    if (!existingGtm) {
+      const gtmScript = document.createElement("script");
+      gtmScript.async = true;
+      gtmScript.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(GTM_CONTAINER_ID)}`;
+      document.head.appendChild(gtmScript);
     }
   }
 
