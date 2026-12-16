@@ -56,7 +56,9 @@
   }
   </script>
 
-  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="icon" type="image/webp" href="assets/logo.webp">
+  <link rel="preload" as="image" href="assets/teddy-mascot.webp" fetchpriority="high">
+  <style>:root{color-scheme:dark;--bg:#0b0712;--surface:#161022;--purple:#7c3aed;--violet:#a855f7;--gold:#f5c542;--text:#f5f1ff;--muted:#b8accc;--header-height:78px}*,*::before,*::after{box-sizing:border-box}body{margin:0;min-height:100vh;background:#0b0712;color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,sans-serif;line-height:1.6;overflow-x:clip}img,svg,canvas{display:block;max-width:100%}.site-header{position:sticky;top:0;z-index:100;height:var(--header-height);background:rgba(11,7,18,.82);border-bottom:1px solid rgba(168,85,247,.16)}.container{width:min(100% - 32px,1260px);margin-inline:auto}.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:100%}.hero-title{margin:0 0 14px;font-family:"Palatino Linotype","Book Antiqua",Georgia,serif;font-size:clamp(2.15rem,5.2vw,4.15rem);line-height:1.05;font-weight:700}</style>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -67,7 +69,7 @@
   <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a class="brand-lockup" href="/" aria-label="Purple Knights Home">
-        <span class="brand-logo-ring"><img src="assets/logo.jpg" alt="Purple Knights official logo" width="44" height="44" class="brand-logo-img"></span>
+        <span class="brand-logo-ring"><img src="assets/logo.webp" alt="Purple Knights official logo" width="44" height="44" decoding="async" class="brand-logo-img"></span>
         <span class="brand-text"><span class="brand-wordmark">PURPLE KNIGHTS</span><span class="brand-sub">Tradition &bull; Energy &bull; Celebration</span></span>
       </a>
       <nav class="primary-nav" aria-label="Primary navigation">
@@ -91,7 +93,7 @@
       <div class="mobile-drawer-backdrop" data-drawer-close></div>
       <nav class="mobile-drawer-panel" aria-label="Mobile navigation">
         <div class="mobile-drawer-head">
-          <span class="drawer-brand-mini"><img src="assets/logo.jpg" alt="" width="34" height="34" class="brand-logo-img"><span class="brand-wordmark">PURPLE KNIGHTS</span></span>
+          <span class="drawer-brand-mini"><img src="assets/logo.webp" alt="" width="34" height="34" loading="lazy" decoding="async" class="brand-logo-img"><span class="brand-wordmark">PURPLE KNIGHTS</span></span>
           <button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="Close navigation menu">
             <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
           </button>
@@ -140,7 +142,7 @@
           </div>
 
           <div class="service-seo-media">
-            <img src="assets/teddy-mascot.jpg" alt="Purple Knights 12ft giant purple mascot dancing with confetti" width="800" height="600">
+            <img src="assets/teddy-mascot.webp" alt="Purple Knights 12ft giant purple mascot dancing with confetti" width="800" height="600" fetchpriority="high" decoding="sync">
           </div>
         </div>
       </div>
@@ -228,7 +230,7 @@
 
         <div class="combo-showcase-banner">
           <div class="combo-poster-frame">
-            <img src="assets/poster-combo.jpg" alt="Purple Knights Chenda Melam and 12 Feet Teddy Show combo poster" width="340" height="425">
+            <img src="assets/poster-combo.webp" alt="Purple Knights Chenda Melam and 12 Feet Teddy Show combo poster" width="340" height="425" loading="lazy" decoding="async">
           </div>
           <div class="combo-showcase-copy">
             <span class="eyebrow">Explore All Services</span>
@@ -250,7 +252,7 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <a class="brand-lockup" href="/">
-          <span class="brand-logo-ring"><img src="assets/logo.jpg" alt="Purple Knights logo" width="40" height="40" class="brand-logo-img"></span>
+          <span class="brand-logo-ring"><img src="assets/logo.webp" alt="Purple Knights logo" width="40" height="40" loading="lazy" decoding="async" class="brand-logo-img"></span>
           <span class="brand-text"><span class="brand-wordmark">PURPLE KNIGHTS</span><span class="brand-sub">Tradition. Energy. Celebration.</span></span>
         </a>
         <p class="footer-description">Event entertainment combining Kerala Chenda Melam, DJ &amp; fusion, all varieties of teddy &amp; mascot shows, car surprise packages and catering all over India.</p>

@@ -153,7 +153,9 @@
   }
   </script>
 
-  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="icon" type="image/webp" href="assets/logo.webp">
+  <link rel="preload" as="image" href="assets/chenda-outdoor.webp" fetchpriority="high">
+  <style>:root{color-scheme:dark;--bg:#0b0712;--surface:#161022;--purple:#7c3aed;--violet:#a855f7;--gold:#f5c542;--text:#f5f1ff;--muted:#b8accc;--border:rgba(168,85,247,.28);--header-height:78px}*,*::before,*::after{box-sizing:border-box}body{margin:0;min-height:100vh;background:#0b0712;color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,sans-serif;line-height:1.6;overflow-x:clip}img,svg,canvas{display:block;max-width:100%}.site-header{position:sticky;top:0;z-index:100;height:var(--header-height);background:rgba(11,7,18,.82);border-bottom:1px solid rgba(168,85,247,.16)}.container{width:min(100% - 32px,1260px);margin-inline:auto}.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:100%}.hero{position:relative;padding-top:clamp(28px,4vw,52px);overflow:hidden}.hero-grid{display:grid;grid-template-columns:1fr;align-items:center;gap:clamp(30px,5vw,56px)}.hero-title{margin:0 0 14px;font-family:"Palatino Linotype","Book Antiqua",Georgia,serif;font-size:clamp(2.15rem,5.2vw,4.15rem);line-height:1.05;font-weight:700}.hero-description{margin:0 0 26px;max-width:54ch;color:var(--muted)}.hero-reveal{opacity:1;transform:none}.stage-photo-frame{position:relative;border-radius:26px;overflow:hidden;border:1px solid rgba(245,197,66,.5);aspect-ratio:4/3;background:#140c24}.stage-active-photo{width:100%;height:100%;object-fit:cover;object-position:center 22%}@media(min-width:1024px){.hero-grid{grid-template-columns:1.12fr .88fr}}</style>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -169,10 +171,11 @@
       <a class="brand-lockup" href="#home" data-route="home" aria-label="Purple Knights Home">
         <span class="brand-logo-ring">
           <img
-            src="assets/logo.jpg"
+            src="assets/logo.webp"
             alt="Purple Knights official logo"
             width="44"
             height="44"
+            decoding="async"
             class="brand-logo-img"
           >
         </span>
@@ -218,7 +221,7 @@
       <nav class="mobile-drawer-panel" aria-label="Mobile navigation">
         <div class="mobile-drawer-head">
           <span class="drawer-brand-mini">
-            <img src="assets/logo.jpg" alt="" width="34" height="34" class="brand-logo-img">
+            <img src="assets/logo.webp" alt="" width="34" height="34" loading="lazy" decoding="async" class="brand-logo-img">
             <span class="brand-wordmark">PURPLE KNIGHTS</span>
           </span>
           <button
@@ -318,10 +321,12 @@
             <!-- Interactive Live Photo Card Stack -->
             <div class="stage-photo-frame">
               <img
-                src="assets/chenda-outdoor.jpg"
+                src="assets/chenda-outdoor.webp"
                 alt="Purple Knights Kerala Chenda Melam live performance"
                 width="800"
                 height="1000"
+                fetchpriority="high"
+                decoding="sync"
                 class="stage-active-photo"
                 id="stage-active-photo"
               >
@@ -342,11 +347,11 @@
 
             <!-- Floating 3D Brand Badge & Poster Card -->
             <div class="stage-floating-crest" aria-hidden="true">
-              <img src="assets/logo.jpg" alt="" width="84" height="84" class="floating-crest-img">
+              <img src="assets/logo.webp" alt="" width="84" height="84" decoding="async" class="floating-crest-img">
             </div>
 
             <div class="stage-floating-ticket">
-              <img src="assets/poster-2026-27.jpg" alt="Purple Knights 2026-27 Bookings Open" width="46" height="46" class="floating-ticket-thumb">
+              <img src="assets/poster-2026-27-thumb.webp" alt="Purple Knights 2026-27 Bookings Open" width="46" height="46" decoding="async" class="floating-ticket-thumb">
               <div class="floating-ticket-meta">
                 <span class="floating-ticket-kicker">2026&ndash;27 Bookings</span>
                 <span class="floating-ticket-title">All Over India</span>
@@ -409,7 +414,7 @@
           <article class="service-card" data-service-id="chenda-melam">
             <div class="service-media">
               <span class="service-number-pill">01</span>
-              <img class="service-media-img" src="assets/chenda-outdoor.jpg" alt="Four Purple Knights drummers playing Kerala Chenda Melam outdoors" width="640" height="400">
+              <img class="service-media-img" src="assets/chenda-outdoor.webp" alt="Four Purple Knights drummers playing Kerala Chenda Melam outdoors" width="640" height="400" loading="lazy" decoding="async">
               <div class="service-media-overlay"></div>
             </div>
             <div class="service-content">
@@ -426,7 +431,7 @@
           <article class="service-card" data-service-id="dj-fusion">
             <div class="service-media">
               <span class="service-number-pill">02</span>
-              <img class="service-media-img" src="assets/dj-console.jpg" alt="Purple Knights DJ console with vibrant LED lighting" width="640" height="400">
+              <img class="service-media-img" src="assets/dj-console.webp" alt="Purple Knights DJ console with vibrant LED lighting" width="640" height="400" loading="lazy" decoding="async">
               <div class="service-media-overlay"></div>
             </div>
             <div class="service-content">
@@ -443,7 +448,7 @@
           <article class="service-card" data-service-id="mascot-shows">
             <div class="service-media">
               <span class="service-number-pill">03</span>
-              <img class="service-media-img" src="assets/teddy-mascot.jpg" alt="Purple Knights giant purple mascot surrounded by celebration confetti" width="640" height="400">
+              <img class="service-media-img" src="assets/teddy-mascot.webp" alt="Purple Knights giant purple mascot surrounded by celebration confetti" width="640" height="400" loading="lazy" decoding="async">
               <div class="service-media-overlay"></div>
             </div>
             <div class="service-content">
@@ -461,7 +466,7 @@
           <article class="service-card" data-service-id="car-surprise">
             <div class="service-media">
               <span class="service-number-pill">04</span>
-              <img class="service-media-img" src="assets/car-surprise.jpg" alt="Car trunk decorated with gold Happy Anniversary banner and balloons" width="640" height="400">
+              <img class="service-media-img" src="assets/car-surprise.webp" alt="Car trunk decorated with gold Happy Anniversary banner and balloons" width="640" height="400" loading="lazy" decoding="async">
               <div class="service-media-overlay"></div>
             </div>
             <div class="service-content">
@@ -478,7 +483,7 @@
           <article class="service-card" data-service-id="catering">
             <div class="service-media">
               <span class="service-number-pill">05</span>
-              <img class="service-media-img" src="assets/catering-feast.jpg" alt="Traditional South Indian banana-leaf catering feast with biryani, starters, curries and sweets" width="640" height="400">
+              <img class="service-media-img" src="assets/catering-feast.webp" alt="Traditional South Indian banana-leaf catering feast with biryani, starters, curries and sweets" width="640" height="400" loading="lazy" decoding="async">
               <div class="service-media-overlay"></div>
             </div>
             <div class="service-content">
@@ -592,7 +597,7 @@
         <!-- Featured Combo Spotlight Banner using Real Poster Graphic -->
         <div class="combo-showcase-banner" data-reveal>
           <div class="combo-poster-frame">
-            <img src="assets/poster-combo.jpg" alt="Purple Knights Chenda Melam and 12 Feet Teddy Show combo poster" width="340" height="425">
+            <img src="assets/poster-combo.webp" alt="Purple Knights Chenda Melam and 12 Feet Teddy Show combo poster" width="340" height="425" loading="lazy" decoding="async">
           </div>
           <div class="combo-showcase-copy">
             <span class="eyebrow">Popular Celebration Combo</span>
@@ -739,7 +744,7 @@
           <!-- Live Selected-Services Summary -->
           <aside class="package-summary" aria-label="Selected services summary">
             <div class="summary-brand-banner">
-              <img src="assets/logo.jpg" alt="" class="summary-mini-logo">
+              <img src="assets/logo.webp" alt="" width="34" height="34" loading="lazy" decoding="async" class="summary-mini-logo">
               <div>
                 <span class="summary-eyebrow">Live Package Summary</span>
                 <p class="summary-sub-brand">Purple Knights Events</p>
@@ -831,7 +836,7 @@
         <div class="contact-card" data-reveal>
           <div class="contact-visual-col">
             <div class="contact-poster-card">
-              <img src="assets/poster-2026-27.jpg" alt="Purple Knights 2026-27 Bookings Now Open — 7604857574" width="360" height="360" class="contact-poster-img">
+              <img src="assets/poster-2026-27.webp" alt="Purple Knights 2026-27 Bookings Now Open — 7604857574" width="360" height="360" loading="lazy" decoding="async" class="contact-poster-img">
             </div>
           </div>
 
@@ -896,7 +901,7 @@
         </svg>
       </button>
       <div class="lightbox-media" id="lightbox-media">
-        <img id="lightbox-img" src="assets/logo.jpg" alt="Purple Knights preview" width="400" height="400" hidden>
+        <img id="lightbox-img" src="assets/logo.webp" alt="Purple Knights preview" width="400" height="400" loading="lazy" decoding="async" hidden>
         <iframe
           id="lightbox-embed"
           class="lightbox-embed"
@@ -928,7 +933,7 @@
       <div class="footer-brand">
         <a class="brand-lockup" href="#home" data-route="home">
           <span class="brand-logo-ring">
-            <img src="assets/logo.jpg" alt="Purple Knights logo" width="40" height="40" class="brand-logo-img">
+            <img src="assets/logo.webp" alt="Purple Knights logo" width="40" height="40" loading="lazy" decoding="async" class="brand-logo-img">
           </span>
           <span class="brand-text">
             <span class="brand-wordmark">PURPLE KNIGHTS</span>
