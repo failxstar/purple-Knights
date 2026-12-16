@@ -5,15 +5,27 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "purple-knights.vercel.app" }],
+      "destination": "https://purpleknights.in/",
+      "statusCode": 301
+    },
+    {
       "source": "/index.html",
       "has": [{ "type": "host", "value": "purple-knights.vercel.app" }],
       "destination": "https://purpleknights.in/",
       "statusCode": 301
     },
     {
-      "source": "/:path*",
+      "source": "/:path+",
       "has": [{ "type": "host", "value": "purple-knights.vercel.app" }],
-      "destination": "https://purpleknights.in/:path*",
+      "destination": "https://purpleknights.in/:path+",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.purpleknights.in" }],
+      "destination": "https://purpleknights.in/",
       "statusCode": 301
     },
     {
@@ -23,9 +35,9 @@
       "statusCode": 301
     },
     {
-      "source": "/:path*",
+      "source": "/:path+",
       "has": [{ "type": "host", "value": "www.purpleknights.in" }],
-      "destination": "https://purpleknights.in/:path*",
+      "destination": "https://purpleknights.in/:path+",
       "statusCode": 301
     },
     { "source": "/index.html", "destination": "/", "statusCode": 301 },
