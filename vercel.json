@@ -4,13 +4,37 @@
   "outputDirectory": "purple-knights",
   "trailingSlash": false,
   "redirects": [
-    { "source": "/index.html", "destination": "/", "permanent": true },
-    { "source": "/kerala-chenda-melam", "destination": "/kerala-chenda-melam.html", "permanent": true },
-    { "source": "/dj-fusion", "destination": "/dj-fusion.html", "permanent": true },
-    { "source": "/teddy-mascot-shows", "destination": "/teddy-mascot-shows.html", "permanent": true },
-    { "source": "/car-surprise", "destination": "/car-surprise.html", "permanent": true },
-    { "source": "/catering-service", "destination": "/catering-service.html", "permanent": true },
-    { "source": "/blog", "destination": "/blog.html", "permanent": true }
+    {
+      "source": "/index.html",
+      "has": [{ "type": "host", "value": "purple-knights.vercel.app" }],
+      "destination": "https://purpleknights.in/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "purple-knights.vercel.app" }],
+      "destination": "https://purpleknights.in/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html",
+      "has": [{ "type": "host", "value": "www.purpleknights.in" }],
+      "destination": "https://purpleknights.in/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.purpleknights.in" }],
+      "destination": "https://purpleknights.in/:path*",
+      "statusCode": 301
+    },
+    { "source": "/index.html", "destination": "/", "statusCode": 301 },
+    { "source": "/kerala-chenda-melam", "destination": "/kerala-chenda-melam.html", "statusCode": 301 },
+    { "source": "/dj-fusion", "destination": "/dj-fusion.html", "statusCode": 301 },
+    { "source": "/teddy-mascot-shows", "destination": "/teddy-mascot-shows.html", "statusCode": 301 },
+    { "source": "/car-surprise", "destination": "/car-surprise.html", "statusCode": 301 },
+    { "source": "/catering-service", "destination": "/catering-service.html", "statusCode": 301 },
+    { "source": "/blog", "destination": "/blog.html", "statusCode": 301 }
   ],
   "headers": [
     {

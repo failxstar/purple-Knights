@@ -27,4 +27,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://purple-knights.vercel.app/sitemap.xml
+Sitemap: https://purpleknights.in/sitemap.xml

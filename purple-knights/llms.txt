@@ -3,13 +3,13 @@
 > Tradition. Energy. Celebration. Official pan-India event entertainment website for Kerala Chenda Melam, DJ & Fusion, Teddy Works & Mascot Shows, Car Surprise Packages, and Event Catering.
 
 ## Core Pages
-- [Purple Knights Home](https://purple-knights.vercel.app/): Main overview, 28 Instagram Reels & event gallery, custom WhatsApp package builder, and direct contact (+91 76048 57574).
-- [Kerala Chenda Melam](https://purple-knights.vercel.app/kerala-chenda-melam.html): Traditional Kerala Chenda Melam percussion troupes for weddings, processions, festivals, and VIP entrances all over India.
-- [DJ & Chenda Fusion](https://purple-knights.vercel.app/dj-fusion.html): High-energy DJ consoles, sound systems, stage lighting, and live DJ + Chenda Melam fusion sets.
-- [Teddy Works & Mascot Shows](https://purple-knights.vercel.app/teddy-mascot-shows.html): All types and varieties of Teddy Bears and costumed mascot characters arranged, including 12ft Giant Purple Teddy.
-- [Car Surprise Packages](https://purple-knights.vercel.app/car-surprise.html): Decorated car trunk surprises with fairy lights, balloons, celebration banners, and gift hampers.
-- [Event Catering Services](https://purple-knights.vercel.app/catering-service.html): Traditional South Indian banana-leaf feasts, biryani spreads, and celebration hospitality.
-- [Event Planning Guides](https://purple-knights.vercel.app/blog.html): Practical wedding, birthday, mascot, car surprise, and catering planning checklists.
+- [Purple Knights Home](https://purpleknights.in/): Main overview, 28 Instagram Reels & event gallery, custom WhatsApp package builder, and direct contact (+91 76048 57574).
+- [Kerala Chenda Melam](https://purpleknights.in/kerala-chenda-melam.html): Traditional Kerala Chenda Melam percussion troupes for weddings, processions, festivals, and VIP entrances all over India.
+- [DJ & Chenda Fusion](https://purpleknights.in/dj-fusion.html): High-energy DJ consoles, sound systems, stage lighting, and live DJ + Chenda Melam fusion sets.
+- [Teddy Works & Mascot Shows](https://purpleknights.in/teddy-mascot-shows.html): All types and varieties of Teddy Bears and costumed mascot characters arranged, including 12ft Giant Purple Teddy.
+- [Car Surprise Packages](https://purpleknights.in/car-surprise.html): Decorated car trunk surprises with fairy lights, balloons, celebration banners, and gift hampers.
+- [Event Catering Services](https://purpleknights.in/catering-service.html): Traditional South Indian banana-leaf feasts, biryani spreads, and celebration hospitality.
+- [Event Planning Guides](https://purpleknights.in/blog.html): Practical wedding, birthday, mascot, car surprise, and catering planning checklists.
 
 ## Direct Contact & Social
 - [Instagram (@_purple.knights_)](https://www.instagram.com/_purple.knights_/): Official Reels, performance highlights, and 2026-27 booking updates.
